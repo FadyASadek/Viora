@@ -1,0 +1,19 @@
+---
+import type { Lang } from '@/types/viora';
+import { SUPPORTED_LANGS, t } from '@/lib/i18n';
+import CategoryCataloguePage from '@/components/CategoryCataloguePage.astro';
+
+export function getStaticPaths() {
+  return SUPPORTED_LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+---
+
+<CategoryCataloguePage
+  lang={lang}
+  pageTitle={`${t(lang, 'catalogue.title')} | Viora`}
+  pageDescription={t(lang, 'catalogue.subtitle')}
+  heading={t(lang, 'catalogue.title')}
+  intro={t(lang, 'catalogue.subtitle')}
+/>

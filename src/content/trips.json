@@ -1,0 +1,1209 @@
+[
+  {
+    "slug": "orange-bay-island-trip",
+    "title": {
+      "en": "Orange Bay Island Trip",
+      "de": "Orange Bay Inselausflug",
+      "ru": "Остров Оранж Бэй (Orange Bay)"
+    },
+    "summary": {
+      "en": "Full-day Red Sea boat trip to Giftun Island's white-sand shallows with two guided reef snorkelling stops and fresh lunch on board.",
+      "de": "Ganztägige Bootstour zur Giftun-Insel mit zwei geführten Schnorchelstopps, flachem Sandstrand und frischem Mittagessen an Bord.",
+      "ru": "Морская прогулка на остров Гифтун: белоснежный пляж Оранж Бэй, две остановки для снорклинга у рифов и обед на яхте."
+    },
+    "description": {
+      "en": "Sail out from Hurghada marina across turquoise Red Sea water to Orange Bay on Giftun Island. Spend around two relaxed hours on the wooden boardwalks and waist-deep sandy bay, then explore two vibrant coral reefs with our crew before enjoying a freshly cooked buffet lunch and soft drinks on board.",
+      "de": "Fahren Sie von der Marina in Hurghada über türkisblaues Wasser zur Orange Bay auf der Giftun-Insel. Verbringen Sie rund zwei entspannte Stunden am flachen Sandstrand und schnorcheln Sie an zwei farbenfrohen Korallenriffen, inklusive frisch zubereitetem Mittagsbuffet und Softdrinks an Bord.",
+      "ru": "Отправляйтесь из марины Хургады на комфортной яхте к бухте Оранж Бэй на острове Гифтун. Вас ждут около двух часов отдыха на мелководном песчаном пляже, два снорклинг-стопа у живых коралловых рифов, а также свежий обед и безалкогольные напитки на борту."
+    },
+    "category": "sea",
+    "tags": ["family", "lunch", "non-swimmers"],
+    "durationHours": 8,
+    "durationLabel": {
+      "en": "Full day (08:00–16:00)",
+      "de": "Ganztag (08:00–16:00)",
+      "ru": "Полный день (08:00–16:00)"
+    },
+    "tiers": [
+      {
+        "id": "group",
+        "name": { "en": "Group boat", "de": "Gruppenboot", "ru": "Групповая яхта" },
+        "description": {
+          "en": "Spacious two-deck yacht with shaded seating, buffet lunch, and snorkel gear.",
+          "de": "Geräumige Zweideck-Yacht mit schattigen Sitzplätzen, Mittagsbuffet und Schnorchelausrüstung.",
+          "ru": "Просторная двухпалубная яхта с тенью, обедом «шведский стол» и масками."
+        },
+        "price": { "type": "per_person", "adult": 25, "child": 15 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Around 2 hours on Orange Bay's sandy shallows and wooden lounges",
+        "Two guided Red Sea coral reef snorkelling stops with equipment included",
+        "Freshly cooked buffet lunch, seasonal fruit, and soft drinks on board",
+        "Ideal for families and casual swimmers — waist-deep beach entry"
+      ],
+      "de": [
+        "Rund 2 Stunden am flachen Sandstrand und auf den Holzstegen von Orange Bay",
+        "Zwei geführte Schnorchelstopps an Korallenriffen inkl. Ausrüstung",
+        "Frisch gekochtes Mittagsbuffet, Obst und Softdrinks an Bord",
+        "Ideal für Familien und Nichtschwimmer — seichter Strandeinstieg"
+      ],
+      "ru": [
+        "Около 2 часов отдыха на пляже Оранж Бэй с удобным пологим входом",
+        "Две остановки для снорклинга у коралловых рифов, снаряжение включено",
+        "Свежий обед, сезонные фрукты и прохладительные напитки на борту",
+        "Подходит семьям с детьми и тем, кто неуверенно плавает"
+      ]
+    },
+    "itinerary": [
+      { "time": "08:00", "text": { "en": "Hotel pickup and transfer to Hurghada marina", "de": "Hotelabholung und Transfer zur Marina", "ru": "Трансфер из отеля в марину Хургады" } },
+      { "time": "08:45", "text": { "en": "Board yacht, crew safety briefing, set sail for Giftun Island", "de": "Boarding, Sicherheitseinweisung und Ausfahrt Richtung Giftun", "ru": "Посадка на яхту, инструктаж и выход в море" } },
+      { "time": "09:45", "text": { "en": "First guided coral reef snorkelling stop (45 min)", "de": "Erster geführter Schnorchelstopp am Korallenriff (45 Min.)", "ru": "Первая остановка для снорклинга у рифа (45 мин)" } },
+      { "time": "11:00", "text": { "en": "Arrive at Orange Bay — 2 hours free time on the beach and shallows", "de": "Ankunft in der Orange Bay — 2 Stunden Freizeit am Strand", "ru": "Прибытие на Оранж Бэй — 2 часа свободного времени на пляже" } },
+      { "time": "13:15", "text": { "en": "Buffet lunch and cold drinks served on board", "de": "Mittagsbuffet und gekühlte Getränke an Bord", "ru": "Обед и напитки на борту яхты" } },
+      { "time": "14:15", "text": { "en": "Second snorkelling reef stop before cruising back", "de": "Zweiter Schnorchelstopp vor der Rückfahrt", "ru": "Вторая остановка для снорклинга и возвращение" } },
+      { "time": "16:00", "text": { "en": "Return to marina and drop-off at your hotel", "de": "Rückkehr zur Marina und Transfer zurück ins Hotel", "ru": "Возвращение в марину и трансфер в отель" } }
+    ],
+    "included": {
+      "en": [
+        "Round-trip hotel transfer (free in Hurghada; flat supplement for nearby bays)",
+        "Orange Bay island entrance fee and marina fees",
+        "Mask, snorkel, fins, and life jacket",
+        "Buffet lunch, water, tea, coffee, and soft drinks"
+      ],
+      "de": [
+        "Hin- und Rücktransfer ab Hotel (in Hurghada kostenlos)",
+        "Inseleintritt Orange Bay und Hafengebühren",
+        "Maske, Schnorchel, Flossen und Schwimmweste",
+        "Mittagsbuffet, Wasser, Tee, Kaffee und Softdrinks"
+      ],
+      "ru": [
+        "Трансфер из отеля и обратно (в Хургаде бесплатно)",
+        "Входной билет на остров Оранж Бэй и портовые сборы",
+        "Маска, трубка, ласты и спасательный жилет",
+        "Обед, вода, чай, кофе и безалкогольные напитки"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Beach towels (bring from your hotel)",
+        "Personal photos or optional beanbag cabanas on the island",
+        "Tips for crew (optional)"
+      ],
+      "de": [
+        "Strandhandtücher (bitte aus dem Hotel mitbringen)",
+        "Professionelle Fotos oder optionale Sitzsäcke am Strand",
+        "Trinkgeld für die Crew (freiwillig)"
+      ],
+      "ru": [
+        "Пляжные полотенца (возьмите из отеля)",
+        "Услуги фотографа и доп. аренда пуфов на острове",
+        "Чаевые команде (по желанию)"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Bring swimwear, hotel towel, reef-safe sunscreen, sunglasses, and a light layer for the afternoon breeze.",
+        "Children 0–5 travel free; ages 6–11 pay the child price.",
+        "Non-swimmers can relax on the shallow sandy beach or float with a life jacket beside our guide.",
+        "Weather guarantee: if the port authority closes the marina, choose a free date change or full refund."
+      ],
+      "de": [
+        "Bitte Badekleidung, Hotelhandtuch, Sonnenschutz, Sonnenbrille und ein leichtes Oberteil mitnehmen.",
+        "Kinder 0–5 Jahre frei; 6–11 Jahre zahlen den Kinderpreis.",
+        "Nichtschwimmer genießen den flachen Strand oder treiben mit Schwimmweste neben dem Guide.",
+        "Wettergarantie: Bei Hafenschließung kostenloser Ersatztermin oder volle Erstattung."
+      ],
+      "ru": [
+        "Возьмите купальник, полотенце из отеля, солнцезащитный крем, очки и лёгкую накидку от ветра.",
+        "Дети 0–5 лет — бесплатно, 6–11 лет — по детскому тарифу.",
+        "Тем, кто не плавает, комфортно на мелководье пляжа и с жилетом рядом с инструктором.",
+        "Гарантия по погоде: при закрытии порта перенесём дату бесплатно или вернём оплату."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Is the Giftun national park fee included in the price?", "de": "Ist die Nationalparkgebühr im Preis enthalten?", "ru": "Включён ли сбор национального парка Гифтун?" },
+        "a": { "en": "Yes. No extra cash fee is asked at the pier.", "de": "Ja. Am Hafen fallen keine versteckten Gebühren an.", "ru": "Да, никаких скрытых доплат в порту нет." }
+      },
+      {
+        "q": { "en": "Can we stay on the boat if we prefer not to snorkel?", "de": "Können wir an Bord bleiben, wenn wir nicht schnorcheln möchten?", "ru": "Можно ли остаться на яхте во время снорклинга?" },
+        "a": { "en": "Of course. Both decks have shaded cushions and sun loungers while others snorkel.", "de": "Natürlich. Beide Decks bieten schattige Sitzbereiche und Sonnenliegen.", "ru": "Конечно. На яхте есть тенистая зона отдыха и верхняя палуба для загара." }
+      },
+      {
+        "q": { "en": "How is Orange Bay different from Paradise Island?", "de": "Was ist der Unterschied zwischen Orange Bay und Paradise Island?", "ru": "Чем Оранж Бэй отличается от острова Парадайз?" },
+        "a": { "en": "Orange Bay has iconic wooden swings over very shallow water and a livelier beach club feel. Paradise Island is quieter with wide palm-shaded loungers.", "de": "Orange Bay bietet die bekannten Holzschaukeln im flachen Wasser und lebhafte Atmosphäre. Paradise Island ist ruhiger mit Palmen-Schirmen.", "ru": "На Оранж Бэй есть знаменитые качели в воде и стильная лаунж-зона, а на Парадайз обычно спокойнее и больше теневых зонтиков." }
+      }
+    ],
+    "images": [
+      { "src": "orange-bay-1", "alt": { "en": "Turquoise shallow lagoon and wooden jetty at Orange Bay on Giftun Island, Hurghada", "de": "Türkisfarbene Lagune und Holzsteg an der Orange Bay auf der Giftun-Insel", "ru": "Бирюзовая лагуна и деревянный пирс Оранж Бэй на острове Гифтун" }, "credit": "Mahmoudxx1 / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "hero-red-sea", "alt": { "en": "Calm golden-hour jetty extending into the clear Red Sea", "de": "Ruhiger Holzsteg im klaren Roten Meer", "ru": "Спокойный пирс, уходящий в прозрачные воды Красного моря" }, "credit": "dronepicr / Wikimedia Commons (CC BY 2.0)" },
+      { "src": "reef-corals-1", "alt": { "en": "Vibrant Red Sea coral reef and reef fish seen during snorkelling stop", "de": "Farbenfrohes Korallenriff und Fische im Roten Meer", "ru": "Коралловый риф и тропические рыбы Красного моря" }, "credit": "Wusel007 / Wikimedia Commons (CC BY-SA 3.0)" },
+      { "src": "snorkeling-1", "alt": { "en": "Snorkellers floating above clear Red Sea coral garden", "de": "Schnorchler über einem klaren Korallengarten in Hurghada", "ru": "Снорклинг над коралловым рифом в Хургаде" }, "credit": "Fanny S Forsdik / Wikimedia Commons (CC BY-SA 3.0)" },
+      { "src": "snorkeling-2", "alt": { "en": "Day excursion boats anchored beside turquoise Red Sea reef", "de": "Ausflugsboote an einem türkisfarbenen Riff im Roten Meer", "ru": "Экскурсионные яхты у бирюзового рифа Красного моря" }, "credit": "dronepicr / Wikimedia Commons (CC BY 2.0)" }
+    ],
+    "popular": 100,
+    "active": true,
+    "seo": {
+      "title": {
+        "en": "Orange Bay Island Trip from Hurghada | Viora",
+        "de": "Orange Bay Inselausflug ab Hurghada | Viora",
+        "ru": "Экскурсия на Оранж Бэй из Хургады | Viora"
+      },
+      "description": {
+        "en": "Full-day Orange Bay boat trip from Hurghada with 2 coral reef snorkel stops, lunch, drinks, and free 24h cancellation.",
+        "de": "Ganztagesausflug zur Orange Bay ab Hurghada inkl. 2 Schnorchelstopps, Mittagessen und 24h kostenloser Stornierung.",
+        "ru": "Морская экскурсия на Оранж Бэй из Хургады: 2 остановки у рифов, обед, напитки и бесплатная отмена за 24ч."
+      }
+    }
+  },
+  {
+    "slug": "paradise-island-trip",
+    "title": { "en": "Paradise Island Trip" },
+    "summary": { "en": "Relaxed full-day beach escape to Giftun's Paradise shore with palm-shaded loungers, coral reef snorkelling, and buffet lunch." },
+    "description": { "en": "Cruise across the Red Sea to the calm southern beach of Giftun Island, known as Paradise Island. Enjoy unhurried beach time under natural palm umbrellas, crystal-clear swimming directly from the sand, a guided snorkelling stop at a colourful reef, and a generous lunch on board or island-side." },
+    "category": "sea",
+    "tags": ["family", "lunch", "non-swimmers"],
+    "durationHours": 8,
+    "durationLabel": { "en": "Full day (08:00–16:00)" },
+    "tiers": [
+      {
+        "id": "group",
+        "name": { "en": "Group boat" },
+        "description": { "en": "Comfortable Red Sea yacht with shaded lounges, island access, and buffet lunch." },
+        "price": { "type": "per_person", "adult": 30, "child": 18 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Relaxed beach time on Paradise Island's wide sandy shore",
+        "Natural palm-leaf shade umbrellas included on the beach",
+        "Guided coral reef snorkelling stop with full gear provided",
+        "Freshly prepared lunch and soft drinks included"
+      ]
+    },
+    "itinerary": [
+      { "time": "08:00", "text": { "en": "Air-conditioned pickup from your hotel" } },
+      { "time": "08:45", "text": { "en": "Yacht departure from Hurghada marina toward Giftun Island" } },
+      { "time": "09:45", "text": { "en": "Snorkelling stop at a sheltered Red Sea coral reef" } },
+      { "time": "11:00", "text": { "en": "Shuttle landing on Paradise Island beach — relax and swim" } },
+      { "time": "13:00", "text": { "en": "Buffet lunch with fresh salads, grilled dishes, and soft drinks" } },
+      { "time": "14:30", "text": { "en": "Return to yacht for an afternoon swim and sail back" } },
+      { "time": "16:00", "text": { "en": "Marina arrival and hotel drop-off" } }
+    ],
+    "included": {
+      "en": [
+        "Hotel transfer (free in Hurghada)",
+        "Paradise Island beach access and national park fees",
+        "Buffet lunch and non-alcoholic drinks",
+        "Snorkelling mask, fins, and life jacket"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Hotel beach towels",
+        "Optional water-sports or island photography",
+        "Optional crew tips"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Paradise Island tends to feel calmer and more spacious than Orange Bay.",
+        "Children 0–5 join free; ages 6–11 pay the child rate.",
+        "Easy sandy slope into calm shallow water suits young children and non-swimmers.",
+        "Covered by our weather guarantee if the port closes."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Are beach sunbeds or mats included at Paradise Island?" },
+        "a": { "en": "Yes, shaded seating under the island's natural palm umbrellas is included." }
+      },
+      {
+        "q": { "en": "Is lunch served on the island or on the boat?" },
+        "a": { "en": "Depending on boat schedule, lunch is served either in the shaded island restaurant or fresh on board." }
+      },
+      {
+        "q": { "en": "Is Paradise Island suitable for toddlers?" },
+        "a": { "en": "Yes. The soft sandy beach, generous shade, and calm shallows make it one of our easiest family days." }
+      }
+    ],
+    "images": [
+      { "src": "paradise-island-1", "alt": { "en": "White boats anchored in turquoise water off Paradise Island, Hurghada" }, "credit": "kallerna / Wikimedia Commons (CC BY-SA 3.0)" },
+      { "src": "paradise-island-2", "alt": { "en": "Sunlit sandy shoreline of Paradise Island in the Red Sea" }, "credit": "Silar / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "reef-corals-2", "alt": { "en": "Clear underwater coral garden in Egypt's Red Sea" }, "credit": "Thomas Hubauer / Wikimedia Commons (CC BY-SA 2.0)" },
+      { "src": "orange-bay-2", "alt": { "en": "Shallow turquoise water around Giftun Island" }, "credit": "cattan2011 / Wikimedia Commons (CC BY 2.0)" },
+      { "src": "hero-red-sea", "alt": { "en": "Calm Red Sea water stretching toward the horizon" }, "credit": "dronepicr / Wikimedia Commons (CC BY 2.0)" }
+    ],
+    "popular": 88,
+    "active": true,
+    "seo": {
+      "title": { "en": "Paradise Island Boat Trip from Hurghada | Viora" },
+      "description": { "en": "Relaxed full-day Paradise Island trip from Hurghada with beach time, reef snorkelling, lunch, and free 24h cancellation." }
+    }
+  },
+  {
+    "slug": "dolphin-house-snorkeling",
+    "title": { "en": "Dolphin House Snorkelling (Wild Dolphins)" },
+    "summary": { "en": "Full-day Red Sea reef trip to Sha'ab El Erg lagoon where wild dolphins often rest — ethical wildlife watching, sightings never guaranteed." },
+    "description": { "en": "Sail north of Hurghada to Sha'ab El Erg, a horseshoe-shaped coral reef famous as a natural resting area for wild spinner and bottlenose dolphins. We never chase, feed, or touch wildlife — sightings are natural and not guaranteed. Even on quieter wildlife days, two rich reef snorkelling stops and a freshly cooked lunch make this an unforgettable sea day." },
+    "category": "sea",
+    "tags": ["family", "lunch", "adventure"],
+    "durationHours": 8,
+    "durationLabel": { "en": "Full day (08:00–16:00)" },
+    "tiers": [
+      {
+        "id": "group",
+        "name": { "en": "Group boat" },
+        "description": { "en": "Spacious boat to Sha'ab El Erg with two snorkelling guides, gear, and lunch." },
+        "price": { "type": "per_person", "adult": 30, "child": 18 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Visit Sha'ab El Erg lagoon — a natural habitat for wild Red Sea dolphins",
+        "Strict respectful wildlife rules: no chasing, touching, or captive pools",
+        "Two guided coral reef snorkelling stops teeming with tropical fish",
+        "Fresh buffet lunch, drinks, and full snorkelling gear on board"
+      ]
+    },
+    "itinerary": [
+      { "time": "08:00", "text": { "en": "Hotel pickup and transfer to northern Hurghada jetty" } },
+      { "time": "08:45", "text": { "en": "Sail toward Sha'ab El Erg reef (approx. 60–75 min)" } },
+      { "time": "10:00", "text": { "en": "Wildlife scan and respectful swimming if wild dolphins are present" } },
+      { "time": "11:45", "text": { "en": "Guided coral reef snorkelling stop along the reef wall" } },
+      { "time": "13:00", "text": { "en": "Hot buffet lunch and soft drinks on deck" } },
+      { "time": "14:15", "text": { "en": "Second snorkelling reef stop before cruising back" } },
+      { "time": "16:00", "text": { "en": "Return to harbour and transfer back to your hotel" } }
+    ],
+    "included": {
+      "en": [
+        "Round-trip hotel transfer (free in Hurghada)",
+        "Full-day boat trip and national park/marina fees",
+        "Two guided reef snorkelling stops with mask, snorkel, fins, and vest",
+        "Buffet lunch, tea, coffee, water, and soft drinks"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Beach towels",
+        "Underwater photo/video package (optional)",
+        "Crew gratuity (optional)"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Important: these are wild dolphins in open water, so sightings can never be 100% guaranteed.",
+        "We never offer dolphin pools or captive shows. Guides brief guests on calm, respectful behaviour in the water.",
+        "Recommended for confident swimmers and older kids who enjoy deeper reef water (life jackets always available).",
+        "Weather guarantee applies if high wind closes the marina."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Are dolphin sightings guaranteed?" },
+        "a": { "en": "No — and be cautious of anyone who claims they are. These are wild animals in the open Red Sea. Sightings are common at Sha'ab El Erg, but nature decides each day." }
+      },
+      {
+        "q": { "en": "Does this trip stop on a sandy beach?" },
+        "a": { "en": "No, Dolphin House is a reef-and-open-sea boat day. If you want soft beach sand, pick Orange Bay or Paradise Island." }
+      },
+      {
+        "q": { "en": "Can beginners snorkel at Dolphin House?" },
+        "a": { "en": "Yes, life jackets and flotation rings are on board and our guide stays in the water with the group, though water is deeper than island beaches." }
+      }
+    ],
+    "images": [
+      { "src": "dolphins-1", "alt": { "en": "Pod of wild spinner dolphins gliding beneath turquoise Red Sea surface" }, "credit": "Alexander Vasenin / Wikimedia Commons (CC BY-SA 3.0)" },
+      { "src": "dolphins-2", "alt": { "en": "Wild spinner dolphin swimming freely in clear blue Red Sea water" }, "credit": "Alexander Vasenin / Wikimedia Commons (CC BY-SA 3.0)" },
+      { "src": "reef-corals-1", "alt": { "en": "Colourful Red Sea corals and reef fish at Sha'ab El Erg" }, "credit": "Wusel007 / Wikimedia Commons (CC BY-SA 3.0)" },
+      { "src": "snorkeling-2", "alt": { "en": "Excursion yachts anchored in clear turquoise water beside reef" }, "credit": "dronepicr / Wikimedia Commons (CC BY 2.0)" },
+      { "src": "snorkeling-1", "alt": { "en": "Snorkellers floating calmly above vibrant coral formations" }, "credit": "Fanny S Forsdik / Wikimedia Commons (CC BY-SA 3.0)" }
+    ],
+    "popular": 92,
+    "active": true,
+    "seo": {
+      "title": { "en": "Dolphin House Wild Snorkelling Hurghada | Viora" },
+      "description": { "en": "Ethical wild dolphin & reef snorkelling at Sha'ab El Erg from Hurghada. Clear prices, lunch included, sightings honestly not guaranteed." }
+    }
+  },
+  {
+    "slug": "glass-bottom-boat-private",
+    "title": { "en": "Private Glass-Bottom Boat" },
+    "summary": { "en": "Private 4-hour Red Sea glass-bottom boat for up to 6 guests — admire coral gardens dry and seated, with an optional calm swim stop." },
+    "description": { "en": "Charter your own glass-bottom boat for 4 relaxed hours on Hurghada's nearshore coral gardens. Ideal for families with toddlers, grandparents, or non-swimmers who want crystal-clear reef views without getting wet — plus an optional shallow snorkelling stop if anyone in your group wants to jump in." },
+    "category": "private",
+    "tags": ["family", "private", "non-swimmers"],
+    "durationHours": 4,
+    "durationLabel": { "en": "4 hours (morning or afternoon)" },
+    "timeSlots": [
+      { "id": "morning", "label": "09:00–13:00" },
+      { "id": "afternoon", "label": "13:00–17:00" }
+    ],
+    "tiers": [
+      {
+        "id": "private-boat",
+        "name": { "en": "Private boat (up to 6)" },
+        "description": { "en": "Entire boat, captain, soft drinks, and optional snorkelling masks for up to 6 guests." },
+        "price": { "type": "per_group", "group": 80, "maxGuests": 6 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "100% private boat for your group only — priced per boat, up to 6 people",
+        "Wide crystal-clear viewing panels over Hurghada's colourful nearshore coral reefs",
+        "Stay completely dry or add an optional 45-minute calm swim stop",
+        "Flexible morning (09:00) or afternoon (13:00) departure"
+      ]
+    },
+    "itinerary": [
+      { "time": "+00:00", "text": { "en": "Private hotel pickup and short ride to the departure pier" } },
+      { "time": "+00:30", "text": { "en": "Board your private glass-bottom boat and cruise to shallow coral gardens" } },
+      { "time": "+01:00", "text": { "en": "Slow reef viewing through the panoramic glass hull with captain commentary" } },
+      { "time": "+02:15", "text": { "en": "Optional swim/snorkel stop in calm clear water or extended reef cruising" } },
+      { "time": "+03:30", "text": { "en": "Return cruise to the marina and private drop-off at your hotel" } }
+    ],
+    "included": {
+      "en": [
+        "Private glass-bottom boat and licensed captain for 4 hours",
+        "Round-trip private transfer (free in Hurghada; flat supplement outside)",
+        "Bottled water and cold soft drinks",
+        "Snorkelling masks and life jackets if you choose to swim"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Lunch (light snacks available on request)",
+        "Hotel towels",
+        "Optional captain gratuity"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Priced per boat (up to 6 seated guests). Groups of 7+ require a second boat — calculated automatically.",
+        "Children 0–5 travel free without counting as a separate paid transfer seat.",
+        "Excellent choice for non-swimmers, expectant mothers, and families with babies.",
+        "Protected by our marina weather guarantee."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Is the €80 price per person or for the entire boat?" },
+        "a": { "en": "For the entire private boat (up to 6 people) — roughly €13 per person for a full group of 6." }
+      },
+      {
+        "q": { "en": "Is it completely dry inside?" },
+        "a": { "en": "Yes. You sit comfortably in the shaded deck above the wide glass viewing wells." }
+      },
+      {
+        "q": { "en": "Can we choose how long we spend swimming?" },
+        "a": { "en": "Yes — because the boat is private, tell your captain whether you want more reef viewing or a swim stop." }
+      }
+    ],
+    "images": [
+      { "src": "reef-corals-1", "alt": { "en": "Vibrant Red Sea coral garden visible through glass-bottom viewing panels" }, "credit": "Wusel007 / Wikimedia Commons (CC BY-SA 3.0)" },
+      { "src": "glass-bottom-boat", "alt": { "en": "Passengers looking down through glass-bottom boat viewing panels" }, "credit": "National Park Service / Wikimedia Commons (Public domain)" },
+      { "src": "reef-corals-2", "alt": { "en": "Clear shallow reef corals and fish in the Red Sea" }, "credit": "Thomas Hubauer / Wikimedia Commons (CC BY-SA 2.0)" },
+      { "src": "hurghada-marina", "alt": { "en": "Sunny Hurghada marina pier where private boats depart" }, "credit": "Amr F.Nagy / Wikimedia Commons (Public domain)" },
+      { "src": "snorkeling-2", "alt": { "en": "Turquoise reef waters off Egypt's Red Sea coast" }, "credit": "dronepicr / Wikimedia Commons (CC BY 2.0)" }
+    ],
+    "popular": 76,
+    "active": true,
+    "seo": {
+      "title": { "en": "Private Glass-Bottom Boat Hurghada | Viora" },
+      "description": { "en": "Charter a private glass-bottom boat in Hurghada for up to 6 guests. Clear per-boat rate, non-swimmer friendly, 24h free cancellation." }
+    }
+  },
+  {
+    "slug": "private-speedboat",
+    "title": { "en": "Private Speedboat Charter" },
+    "summary": { "en": "Fast 4-hour private speedboat for up to 6 guests — build your own Red Sea route to islands, quiet reefs, or sunset coves." },
+    "description": { "en": "Skip the large group boats and glide across the Red Sea at your own pace. Our 4-hour private speedboat charter lets couples, families, or groups of up to 6 choose their route with a local captain: beat the crowds to Orange Bay or Paradise Island, explore two quiet coral reefs, or enjoy a golden-hour coastal cruise." },
+    "category": "private",
+    "tags": ["family", "private", "adventure"],
+    "durationHours": 4,
+    "durationLabel": { "en": "4 hours (morning or afternoon)" },
+    "timeSlots": [
+      { "id": "morning", "label": "09:00–13:00" },
+      { "id": "afternoon", "label": "13:00–17:00" }
+    ],
+    "tiers": [
+      {
+        "id": "private-boat",
+        "name": { "en": "Private speedboat (up to 6)" },
+        "description": { "en": "Dedicated speedboat, fuel, captain, snorkel kit, and cold drinks for up to 6 guests." },
+        "price": { "type": "per_group", "group": 120, "maxGuests": 6 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "One clear price per boat (up to 6 guests) — about €20 per person when full",
+        "Custom route: arrive at Giftun reefs faster and ahead of big group boats",
+        "Morning (09:00–13:00) or golden afternoon (13:00–17:00) slot",
+        "Cooler box with water, soft drinks, fresh fruit, and snorkel gear included"
+      ]
+    },
+    "itinerary": [
+      { "time": "+00:00", "text": { "en": "Private hotel pickup and direct arrival at the speedboat pier" } },
+      { "time": "+00:25", "text": { "en": "Meet your captain and agree your custom route (islands, reefs, or sandbar)" } },
+      { "time": "+00:50", "text": { "en": "First secluded reef stop for uncrowded snorkelling" } },
+      { "time": "+02:00", "text": { "en": "Cruise to a sandy island shore or second coral reef" } },
+      { "time": "+03:35", "text": { "en": "Fast scenic run back to Hurghada marina and hotel drop-off" } }
+    ],
+    "included": {
+      "en": [
+        "Private speedboat, fuel, and licensed Red Sea captain",
+        "Private round-trip hotel transfer (free in Hurghada)",
+        "Snorkelling equipment and life jackets for everyone",
+        "Chilled water, soft drinks, and seasonal fruit"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Optional island beach-club entrance tickets if you choose to land at Orange Bay/Paradise (€5–€10 paid directly)",
+        "Beach towels",
+        "Optional captain tip"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Maximum 6 guests per speedboat. For 7–12 guests, our calculator quotes two boats side by side.",
+        "Not recommended for guests with severe back problems due to speedboat chop.",
+        "Bring reef-safe sunscreen, hat, and towel.",
+        "Marina weather guarantee included — free reschedule or full refund if port closes."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Can a group of 6 share one private speedboat?" },
+        "a": { "en": "Yes! The boat holds up to 6 guests for €120 total (sample price), working out to €20 per person." }
+      },
+      {
+        "q": { "en": "Can we land on Orange Bay or Paradise Island during the charter?" },
+        "a": { "en": "Yes — just tell your captain. Note that private beach club landing fees are paid separately if you choose to go ashore." }
+      },
+      {
+        "q": { "en": "Is fuel included in the quoted rate?" },
+        "a": { "en": "Yes, fuel for all standard Hurghada & Giftun island routes is included with no surprise surcharges." }
+      }
+    ],
+    "images": [
+      { "src": "speedboat-1", "alt": { "en": "Private speedboats gliding across deep blue coastal water" }, "credit": "Nathannn20 / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "orange-bay-1", "alt": { "en": "Turquoise island lagoon reachable within 20 minutes by speedboat" }, "credit": "Mahmoudxx1 / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "reef-corals-2", "alt": { "en": "Vibrant Red Sea coral reef stop for private snorkelling" }, "credit": "Thomas Hubauer / Wikimedia Commons (CC BY-SA 2.0)" },
+      { "src": "hurghada-marina", "alt": { "en": "Hurghada marina promenade and private charter berths" }, "credit": "Amr F.Nagy / Wikimedia Commons (Public domain)" },
+      { "src": "hero-red-sea", "alt": { "en": "Calm golden hour across the Red Sea" }, "credit": "dronepicr / Wikimedia Commons (CC BY 2.0)" }
+    ],
+    "popular": 85,
+    "active": true,
+    "seo": {
+      "title": { "en": "Private Speedboat Charter Hurghada | Viora" },
+      "description": { "en": "Private 4-hour speedboat charter in Hurghada for up to 6 guests. Custom Red Sea route, clear per-boat rate, free 24h cancellation." }
+    }
+  },
+  {
+    "slug": "semi-submarine",
+    "title": { "en": "Semi-Submarine Reef Explorer" },
+    "summary": { "en": "Family-friendly 3-hour Red Sea trip with panoramic underwater cabin windows 3 metres below the surface — plus optional snorkelling." },
+    "description": { "en": "Step down into an air-conditioned underwater observation deck 3 metres below the Red Sea surface and watch parrotfish, butterflyfish, and vibrant coral walls glide right past your window. Perfect for young children, grandparents, and non-swimmers, with a short optional swim stop on the way back." },
+    "category": "sea",
+    "tags": ["family", "non-swimmers"],
+    "durationHours": 3,
+    "durationLabel": { "en": "3 hours (3 daily slots)" },
+    "timeSlots": [
+      { "id": "slot-0900", "label": "09:00–12:00" },
+      { "id": "slot-1100", "label": "11:00–14:00" },
+      { "id": "slot-1400", "label": "14:00–17:00" }
+    ],
+    "tiers": [
+      {
+        "id": "group",
+        "name": { "en": "Standard ticket" },
+        "description": { "en": "Guaranteed window seat in the underwater observation deck plus hotel transfer." },
+        "price": { "type": "per_person", "adult": 25, "child": 15 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Air-conditioned underwater deck with huge panoramic reef windows",
+        "Short 3-hour duration — back at your hotel in time for lunch or nap time",
+        "Zero swimming required; optional 30-minute calm snorkel stop included",
+        "Children aged 0–5 travel completely free"
+      ]
+    },
+    "itinerary": [
+      { "time": "+00:00", "text": { "en": "Hotel pickup and short transfer to the marina" } },
+      { "time": "+00:30", "text": { "en": "Board the semi-submarine and cruise out to nearshore coral reefs" } },
+      { "time": "+00:55", "text": { "en": "45 minutes inside the underwater observation gallery viewing live reefs" } },
+      { "time": "+01:45", "text": { "en": "Optional 30-minute snorkelling stop from the shaded upper deck" } },
+      { "time": "+02:30", "text": { "en": "Sail back to harbour and drop-off at your hotel" } }
+    ],
+    "included": {
+      "en": [
+        "Round-trip hotel transfer (free in Hurghada)",
+        "Underwater observation deck seat",
+        "One soft drink or bottled water on board",
+        "Optional mask, snorkel, and life jacket for the swim stop"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Lunch (short 3-hour excursion)",
+        "Hotel towel if you choose to swim",
+        "Optional onboard photography"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "The semi-submarine stays partially above water at all times — you can walk freely between the upper deck and the underwater cabin.",
+        "Like all sea trips, semi-submarine departures depend on Egyptian port authority wind clearance.",
+        "Great for toddlers and non-swimmers; strollers fold easily on the upper deck."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Does the semi-submarine close its hatch or fully submerge?" },
+        "a": { "en": "No. The upper deck stays open to fresh air the whole time, so it never feels claustrophobic and guests can step upstairs whenever they like." }
+      },
+      {
+        "q": { "en": "Does the semi-submarine run when the marina is closed for wind?" },
+        "a": { "en": "No — if the port authority closes Hurghada marina due to strong wind, semi-submarines are paused too. We reschedule free or refund in full." }
+      },
+      {
+        "q": { "en": "Is it good for a 4-year-old child?" },
+        "a": { "en": "Yes, it is our top pick for kids aged 2–6 — short duration, huge fish views, and children 0–5 go free." }
+      }
+    ],
+    "images": [
+      { "src": "submarine-1", "alt": { "en": "Red Sea tourist submarine moored beside boarding platform off Hurghada" }, "credit": "Mosbatho / Wikimedia Commons (CC BY 4.0)" },
+      { "src": "submarine-2", "alt": { "en": "Hurghada submarine cruising clear turquoise reef water" }, "credit": "Ad Meskens / Wikimedia Commons (CC BY-SA 3.0)" },
+      { "src": "reef-corals-1", "alt": { "en": "Bright coral reef fish seen from underwater observation windows" }, "credit": "Wusel007 / Wikimedia Commons (CC BY-SA 3.0)" },
+      { "src": "reef-corals-2", "alt": { "en": "Coral walls illuminated by Red Sea sunlight" }, "credit": "Thomas Hubauer / Wikimedia Commons (CC BY-SA 2.0)" },
+      { "src": "hurghada-marina", "alt": { "en": "Calm sunny Hurghada harbour departure point" }, "credit": "Amr F.Nagy / Wikimedia Commons (Public domain)" }
+    ],
+    "popular": 82,
+    "active": true,
+    "seo": {
+      "title": { "en": "Hurghada Semi-Submarine Reef Tour | Viora" },
+      "description": { "en": "3-hour Hurghada semi-submarine trip for families and non-swimmers. Underwater reef windows, kids 0–5 free, 24h free cancellation." }
+    }
+  },
+  {
+    "slug": "super-safari",
+    "title": {
+      "en": "Super Safari: Quad, Camel & Bedouin Dinner",
+      "de": "Super-Safari: Quad, Kamel & Beduinen-Abendessen",
+      "ru": "Супер-сафари: квадроциклы, верблюды и ужин у бедуинов"
+    },
+    "summary": {
+      "en": "Classic 5-hour afternoon desert adventure: quad biking, spider buggy, 4×4 drive to a Bedouin village, camel ride, sunset views, dinner, and evening show.",
+      "de": "Klassische 5-stündige Wüstensafari am Nachmittag: Quad, Buggy, Jeep-Fahrt zum Beduinendorf, Kamelritt, Sonnenuntergang, Abendessen und Show.",
+      "ru": "Насыщенное 5-часовое сафари во второй половине дня: квадроциклы, багги, джип к деревне бедуинов, верблюды, закат, ужин и вечернее шоу."
+    },
+    "description": {
+      "en": "Trade the Red Sea coast for the golden mountains of the Eastern Desert. Start with a safety briefing and guided quad-bike ride across desert tracks, try a short spider-buggy lap, then head deeper by 4×4 to a traditional Bedouin camp for herbal tea, a short camel ride, sunset views, a freshly grilled barbecue dinner, and traditional music under the desert stars.",
+      "de": "Tauschen Sie die Küste gegen die goldenen Berge der Arabischen Wüste. Nach einer kurzen Einweisung fahren Sie mit dem Quad durch die Wüste, testen den Buggy und gelangen im 4×4-Jeep zum Beduinendorf mit Tee, kurzem Kamelritt, Sonnenuntergang, Grillbuffet und Abendshow unter dem Sternenhimmel.",
+      "ru": "Смените пляж на золотые горы Восточной пустыни. После инструктажа вы прокатитесь на квадроциклах и багги, затем на джипе 4×4 отправитесь в деревню бедуинов: традиционный чай, прогулка на верблюде, встреча заката, ужин-барбекю и восточное шоу под звёздным небом."
+    },
+    "category": "desert",
+    "tags": ["family", "lunch", "adventure"],
+    "durationHours": 5,
+    "durationLabel": {
+      "en": "5 hours (13:00–18:00)",
+      "de": "5 Stunden (13:00–18:00)",
+      "ru": "5 часов (13:00–18:00)"
+    },
+    "tiers": [
+      {
+        "id": "group",
+        "name": { "en": "Group safari", "de": "Gruppensafari", "ru": "Групповое сафари" },
+        "description": {
+          "en": "Quad bike, buggy lap, 4×4 transfer to camp, camel ride, BBQ dinner, and show.",
+          "de": "Quad-Fahrt, Buggy-Runde, 4×4-Jeep, Kamelritt, BBQ-Abendessen und Show.",
+          "ru": "Квадроцикл, багги, джип 4×4, верблюд, ужин-барбекю и вечерняя программа."
+        },
+        "price": { "type": "per_person", "adult": 25, "child": 15 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Guided quad-bike ride (approx. 45 min) + desert spider-buggy run",
+        "4×4 desert drive to a Bedouin village with fresh herbal tea",
+        "Short camel ride and panoramic mountain sunset photo stop",
+        "Barbecue dinner, soft drinks, and evening folklore show included"
+      ],
+      "de": [
+        "Geführte Quad-Tour (ca. 45 Min.) plus kurze Buggy-Fahrt",
+        "4×4-Fahrt ins Beduinendorf inklusive frisch gebrühtem Tee",
+        "Kurzer Kamelritt und Fotostopp zum Sonnenuntergang in den Bergen",
+        "Grillbuffet, Softdrinks und traditionelle Abendshow inklusive"
+      ],
+      "ru": [
+        "Катание на квадроциклах (около 45 мин) и заезд на багги",
+        "Поездка на джипе 4×4 в деревню бедуинов с ароматным чаем",
+        "Прогулка на верблюде и панорамный закат в пустынных горах",
+        "Ужин-барбекю, безалкогольные напитки и вечернее шоу включены"
+      ]
+    },
+    "itinerary": [
+      { "time": "13:00", "text": { "en": "Hotel pickup by 4×4 or transfer van to the desert safari station", "de": "Abholung am Hotel und Fahrt zur Safari-Station", "ru": "Трансфер из отеля на сафари-станцию в пустыне" } },
+      { "time": "13:45", "text": { "en": "Safety briefing, practice loop, and 45-minute guided quad-bike ride", "de": "Einweisung, Testrunde und 45-minütige Quad-Fahrt", "ru": "Инструктаж, пробный круг и 45 минут на квадроциклах" } },
+      { "time": "14:45", "text": { "en": "15-minute desert buggy lap followed by 4×4 ride into the desert valley", "de": "15 Minuten Buggy-Runde, danach im Jeep tiefer in die Wüste", "ru": "Заезд на багги (15 мин) и поездка на джипе к лагерю" } },
+      { "time": "15:30", "text": { "en": "Arrive at Bedouin village: welcome tea, bread baking, and camel ride", "de": "Ankunft im Beduinendorf: Tee, Fladenbrot-Backen und Kamelritt", "ru": "Деревня бедуинов: чай, лепёшки и катание на верблюде" } },
+      { "time": "16:45", "text": { "en": "Watch sunset over the Red Sea mountain ridge", "de": "Sonnenuntergang über den Bergen der Wüste", "ru": "Встреча заката над горами пустыни" } },
+      { "time": "17:15", "text": { "en": "Open-air Bedouin barbecue dinner and evening show", "de": "Beduinen-BBQ-Abendessen unter freiem Himmel und Show", "ru": "Ужин-барбекю на свежем воздухе и вечернее шоу" } },
+      { "time": "18:30", "text": { "en": "Return transfer back to your hotel", "de": "Rücktransfer zu Ihrem Hotel", "ru": "Возвращение в отель" } }
+    ],
+    "included": {
+      "en": [
+        "Round-trip hotel transfer (free in Hurghada)",
+        "Quad bike (automatic, easy to ride) and buggy lap",
+        "4×4 desert transport, Bedouin tea, and short camel ride",
+        "BBQ dinner, bottled water, soft drink, and evening show"
+      ],
+      "de": [
+        "Hin- und Rücktransfer ab Hotel (in Hurghada kostenlos)",
+        "Automatik-Quad und Buggy-Runde",
+        "4×4-Wüstentransfer, Beduinentee und Kamelritt",
+        "BBQ-Abendessen, Wasser, Softdrink und Abendshow"
+      ],
+      "ru": [
+        "Трансфер из отеля и обратно (в Хургаде бесплатно)",
+        "Автоматический квадроцикл и заезд на багги",
+        "Джип 4×4, бедуинский чай и прогулка на верблюде",
+        "Ужин-барбекю, вода, безалкогольный напиток и шоу"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Desert scarf (shemagh) and dust goggles — bring sunglasses or rent on site (~€3)",
+        "Optional photo/video USB from camp photographers",
+        "Tips (optional)"
+      ],
+      "de": [
+        "Wüstentuch (Arafat-Tuch) und Schutzbrille — Sonnenbrille mitbringen oder vor Ort leihen (~3 €)",
+        "Optionales Foto-/Videopaket",
+        "Trinkgeld (freiwillig)"
+      ],
+      "ru": [
+        "Арафатка и очки от пыли — возьмите солнечные очки или арендуйте на месте (~3 €)",
+        "Фото- и видеосъёмка (по желанию)",
+        "Чаевые (по желанию)"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Runs even on windy days when the Red Sea marina is closed — ideal backup plan!",
+        "Solo quad driving starts at age 16; younger children ride safely as passengers with an adult or in the 4×4.",
+        "Wear closed shoes, comfortable clothes that can get dusty, and a light jacket for after sunset.",
+        "Not suitable for expectant mothers or guests with severe neck/back injuries."
+      ],
+      "de": [
+        "Findet auch bei starkem Wind statt, wenn die Marina geschlossen ist — idealer Plan B!",
+        "Allein Quad fahren ab 16 Jahren; jüngere Kinder fahren sicher als Beifahrer oder im Jeep mit.",
+        "Geschlossene Schuhe, staubunempfindliche Kleidung und abends eine leichte Jacke mitnehmen.",
+        "Nicht geeignet für Schwangere oder bei schweren Rückenproblemen."
+      ],
+      "ru": [
+        "Проводится даже в ветреные дни, когда закрыт порт — отличный вариант на случай ветра!",
+        "Самостоятельное вождение квадроцикла с 16 лет; дети едут пассажирами со взрослым или на джипе.",
+        "Наденьте закрытую обувь, удобную одежду для пыли и возьмите лёгкую кофту на вечер.",
+        "Не рекомендуется беременным и гостям с серьёзными травмами спины."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Do I need a driving licence to ride a quad bike?", "de": "Brauche ich einen Führerschein für das Quad?", "ru": "Нужны ли водительские права для квадроцикла?" },
+        "a": { "en": "No driving licence is needed. Quads are fully automatic and guides run a quick test loop before heading out.", "de": "Nein, ein Führerschein ist nicht nötig. Die Quads haben Automatikgetriebe und starten mit einer kurzen Übungsrunde.", "ru": "Нет, права не требуются. Квадроциклы автоматические, перед стартом проводится короткий инструктаж." }
+      },
+      {
+        "q": { "en": "Can families with kids aged 6–10 join Super Safari?", "de": "Können Familien mit Kindern von 6–10 Jahren teilnehmen?", "ru": "Подходит ли сафари для детей 6–10 лет?" },
+        "a": { "en": "Yes! Children ride behind a parent on a double quad or inside the 4×4 jeep and love the camels and sunset camp.", "de": "Ja! Kinder fahren hinter einem Elternteil oder im 4×4-Jeep mit und genießen Kamele und Lager.", "ru": "Да! Дети едут вместе с родителем на двухместном квадроцикле или в джипе, а в лагере их ждут верблюды." }
+      },
+      {
+        "q": { "en": "What should I bring for the dust?", "de": "Was sollte ich gegen den Wüstenstaub mitnehmen?", "ru": "Что взять от пыли в пустыне?" },
+        "a": { "en": "Wrap-around sunglasses and a scarf or bandana cover everything nicely. Scarves are also sold locally for a few euros.", "de": "Eine gut sitzende Sonnenbrille und ein Tuch reichen völlig aus. Tücher gibt es vor Ort für wenige Euro.", "ru": "Достаточно солнцезащитных очков и платка или баффа. Арафатку также можно купить на станции." }
+      }
+    ],
+    "images": [
+      { "src": "desert-sunset", "alt": { "en": "Camels walking across golden desert dunes toward sunset mountains", "de": "Kamele auf goldenen Wüstendünen vor den Bergen im Sonnenuntergang", "ru": "Караван верблюдов на золотых дюнах пустыни на закате" }, "credit": "Mustang Joe / Wikimedia Commons (CC0)" },
+      { "src": "desert-quad", "alt": { "en": "Off-road desert buggies kicking up golden sand on sunlit dunes", "de": "Wüstenbuggys auf sonnigen Sanddünen", "ru": "Заезд по песчаным дюнам на сафари" }, "credit": "blmcalifornia / Wikimedia Commons (Public domain)" },
+      { "src": "desert-camel", "alt": { "en": "Tourists enjoying a guided camel ride in a traditional desert camp", "de": "Kamelritt in einem traditionellen Wüstencamp", "ru": "Прогулка на верблюдах в пустынном лагере" }, "credit": "Eva Marie D. Geonzon / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "desert-4x4", "alt": { "en": "4x4 off-road safari vehicle crossing sweeping Egyptian desert sands", "de": "4x4-Geländewagen in der ägyptischen Wüste", "ru": "Внедорожник 4x4 на песчаных дюнах Египта" }, "credit": "Dyaa Eldin Moustafa / Wikimedia Commons (CC0)" },
+      { "src": "area-makadi-bay", "alt": { "en": "Red Sea coastal mountains rising behind Hurghada resorts", "de": "Küstenberge am Roten Meer hinter Hurghada", "ru": "Горы пустыни на побережье Красного моря" }, "credit": "Marc Ryckaert / Wikimedia Commons (CC BY 3.0)" }
+    ],
+    "popular": 96,
+    "active": true,
+    "seo": {
+      "title": {
+        "en": "Hurghada Super Safari: Quad, Camel & Dinner | Viora",
+        "de": "Hurghada Super-Safari: Quad, Kamel & Dinner | Viora",
+        "ru": "Супер-сафари в Хургаде: квадроциклы и ужин | Viora"
+      },
+      "description": {
+        "en": "5-hour Hurghada desert safari with quad bikes, buggy, 4×4 Bedouin village, camel ride, sunset, BBQ dinner, and 24h free cancellation.",
+        "de": "5-stündige Hurghada Wüstensafari mit Quad, Buggy, Beduinendorf, Kamelritt, BBQ-Dinner und 24h kostenloser Stornierung.",
+        "ru": "5-часовое сафари в пустыне Хургады: квадроциклы, багги, деревня бедуинов, верблюды, ужин и бесплатная отмена 24ч."
+      }
+    }
+  },
+  {
+    "slug": "private-desert-4x4",
+    "title": { "en": "Private 4×4 Desert Tour" },
+    "summary": { "en": "Exclusive 5-hour 4×4 desert expedition for up to 4 guests — quiet mountain viewpoints, Bedouin tea, and sunset without the convoy crowds." },
+    "description": { "en": "Explore the Eastern Desert at your own rhythm inside a private air-conditioned Toyota 4×4 with an experienced desert driver. Head beyond the busy quad tracks to silent rock valleys, visit a quiet Bedouin family tent for fresh mint tea, and watch the sunset colours sweep over the Red Sea mountains." },
+    "category": "private",
+    "tags": ["family", "private", "adventure"],
+    "durationHours": 5,
+    "durationLabel": { "en": "5 hours (morning or sunset)" },
+    "timeSlots": [
+      { "id": "morning", "label": "08:00–13:00" },
+      { "id": "sunset", "label": "13:00–18:00" }
+    ],
+    "tiers": [
+      {
+        "id": "private-4x4",
+        "name": { "en": "Private 4×4 (up to 4)" },
+        "description": { "en": "Dedicated 4×4 vehicle, desert driver, Bedouin tea, and water for up to 4 guests." },
+        "price": { "type": "per_group", "group": 90, "maxGuests": 4 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Private 4×4 vehicle for up to 4 people — transparent per-group rate",
+        "Leave the noisy convoy behind for peaceful Eastern Desert canyons",
+        "Choose a cool morning departure or dramatic golden sunset slot",
+        "Bedouin tea stop, scenic viewpoints, and stargazing on the sunset run"
+      ]
+    },
+    "itinerary": [
+      { "time": "+00:00", "text": { "en": "Direct hotel pickup in your private 4×4 Land Cruiser" } },
+      { "time": "+00:45", "text": { "en": "Leave the tarmac and enter the rocky wadis of the Eastern Desert" } },
+      { "time": "+01:45", "text": { "en": "Photo stops at natural desert canyon formations and desert acacia trees" } },
+      { "time": "+02:45", "text": { "en": "Relaxed Bedouin tea hospitality stop and optional short camel walk" } },
+      { "time": "+04:00", "text": { "en": "Panoramic ridge viewpoint for sunset (afternoon slot) before return" } },
+      { "time": "+05:00", "text": { "en": "Drop-off directly at your hotel lobby" } }
+    ],
+    "included": {
+      "en": [
+        "Private air-conditioned 4×4 vehicle and local desert driver",
+        "Hotel pickup and drop-off (free in Hurghada)",
+        "Chilled bottled water, soft drinks, and Bedouin herbal tea",
+        "Flexible route pacing tailored to your group"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Optional quad bike add-on or evening BBQ dinner (available on request)",
+        "Optional driver tip"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Ideal for couples, photographers, and families who want desert scenery without dust-heavy quad convoys.",
+        "Runs reliably even on windy days when Red Sea boats are cancelled.",
+        "Max 4 guests per 4×4 — groups of 5–8 automatically calculate for two vehicles."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Is this trip smooth enough for older travellers or children?" },
+        "a": { "en": "Yes. Because it is private, your driver adjusts speed and trail roughness to keep everyone comfortable." }
+      },
+      {
+        "q": { "en": "Which time slot is better: morning or sunset?" },
+        "a": { "en": "Morning is cooler and bright for canyon photos; sunset (13:00–18:00) is unbeatable for warm colours and romantic views." }
+      },
+      {
+        "q": { "en": "Can we add dinner in the desert?" },
+        "a": { "en": "Yes — mention it in the booking notes and we will share the exact per-person dinner supplement before confirming." }
+      }
+    ],
+    "images": [
+      { "src": "desert-4x4", "alt": { "en": "Private 4x4 safari vehicle crossing wide Egyptian desert dunes" }, "credit": "Dyaa Eldin Moustafa / Wikimedia Commons (CC0)" },
+      { "src": "desert-sunset", "alt": { "en": "Sunset light over golden desert ridges and sand" }, "credit": "Mustang Joe / Wikimedia Commons (CC0)" },
+      { "src": "desert-camel", "alt": { "en": "Traditional desert hospitality and camels in the late afternoon sun" }, "credit": "Eva Marie D. Geonzon / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "desert-quad", "alt": { "en": "Sunlit open sand dunes of the desert" }, "credit": "blmcalifornia / Wikimedia Commons (Public domain)" },
+      { "src": "area-soma-bay", "alt": { "en": "Red Sea coastal plain leading inland toward desert mountains" }, "credit": "dronepicr / Wikimedia Commons (CC BY 2.0)" }
+    ],
+    "popular": 74,
+    "active": true,
+    "seo": {
+      "title": { "en": "Private 4×4 Desert Tour Hurghada | Viora" },
+      "description": { "en": "Private 5-hour 4×4 Eastern Desert tour from Hurghada for up to 4 guests. Sunset views, Bedouin tea, clear per-group price." }
+    }
+  },
+  {
+    "slug": "luxor-day-trip",
+    "title": { "en": "Luxor Day Trip: Karnak & Valley of the Kings" },
+    "summary": { "en": "Full-day journey to ancient Thebes — Karnak Temple, Valley of the Kings, Hatshepsut Temple, Colossi of Memnon, lunch, and licensed Egyptologist." },
+    "description": { "en": "Travel inland from the Red Sea coast to the Nile Valley and stand inside 3,500 years of pharaonic history. With a licensed Egyptologist guide, explore the towering Hypostyle Hall of Karnak Temple, cross to the West Bank for three royal tombs in the Valley of the Kings, visit Queen Hatshepsut's cliffside mortuary temple, and pause at the Colossi of Memnon. Free pickup from all Hurghada and nearby resort areas." },
+    "category": "day-trip",
+    "tags": ["lunch", "history"],
+    "durationHours": 16,
+    "durationLabel": { "en": "Full day (~16 hours)" },
+    "includesPickupAllAreas": true,
+    "tiers": [
+      {
+        "id": "group",
+        "name": { "en": "Group coach" },
+        "description": { "en": "Modern air-conditioned coach, Egyptologist guide, main entrances, and buffet lunch." },
+        "price": { "type": "per_person", "adult": 65, "child": 39 }
+      },
+      {
+        "id": "small-group",
+        "name": { "en": "Small group (max 8)" },
+        "description": { "en": "Faster air-conditioned minibus, fewer hotel stops, and extra time at every temple." },
+        "price": { "type": "per_person", "adult": 90, "child": 54 }
+      },
+      {
+        "id": "private",
+        "name": { "en": "Private car & guide" },
+        "description": { "en": "Your own private vehicle, driver, and dedicated Egyptologist at your exact pace." },
+        "price": { "type": "per_person", "adult": 140, "child": 84 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Karnak Temple Complex and its 134 giant carved sandstone columns",
+        "Three royal tombs in the Valley of the Kings with vibrant wall reliefs",
+        "Mortuary Temple of Queen Hatshepsut and the Colossi of Memnon",
+        "Free hotel pickup from Hurghada, El Gouna, Makadi, Sahl Hasheesh, Soma Bay, and Safaga"
+      ]
+    },
+    "itinerary": [
+      { "time": "05:00", "text": { "en": "Early hotel pickup (order a hotel breakfast box the night before)" } },
+      { "time": "09:15", "text": { "en": "Arrive in Luxor — guided visit to Karnak Temple Complex" } },
+      { "time": "11:45", "text": { "en": "Nile-side restaurant buffet lunch (optional brief Nile felucca crossing)" } },
+      { "time": "13:15", "text": { "en": "Explore three painted royal tombs in the Valley of the Kings" } },
+      { "time": "15:15", "text": { "en": "Visit Hatshepsut's terraced temple and photo stop at Colossi of Memnon" } },
+      { "time": "17:00", "text": { "en": "Depart Luxor for the return drive to the Red Sea" } },
+      { "time": "21:00", "text": { "en": "Drop-off at your hotel in Hurghada or nearby resorts" } }
+    ],
+    "included": {
+      "en": [
+        "Round-trip air-conditioned transport from ALL resort areas (no pickup supplement)",
+        "Licensed Egyptologist guide in your requested language",
+        "Entrance tickets for Karnak Temple, Valley of the Kings (3 tombs), and Hatshepsut Temple",
+        "Buffet lunch in Luxor"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Drinks during lunch",
+        "Extra-ticket tombs (Tutankhamun, Seti I, or Ramses V/VI — optional at ticket office)",
+        "Optional short Nile boat crossing (~€5–€10)"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Drive time is roughly 4 hours each way via the modern Safaga–Qena highway with a comfort stop.",
+        "Ask your hotel reception the evening before for a breakfast box and late-dinner plate.",
+        "Bring passport details/copy, sun hat, comfortable walking shoes, and plenty of water.",
+        "We recommend avoiding Luxor and Cairo on consecutive days — use Plan My Days to space them out."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "How long is the drive from Hurghada to Luxor?" },
+        "a": { "en": "About 4 hours each way (around 3.5 hours from Soma Bay or Safaga), with a midway café/restroom stop." }
+      },
+      {
+        "q": { "en": "Are entrance tickets included or extra?" },
+        "a": { "en": "All three main sites — Karnak, Valley of the Kings (3 standard tombs), and Hatshepsut — are included in the price shown." }
+      },
+      {
+        "q": { "en": "Is Small Group worth the upgrade over Group Coach?" },
+        "a": { "en": "Yes if you value time: a small minibus skips long multi-hotel pickup loops and lets your guide move briskly between temples." }
+      }
+    ],
+    "images": [
+      { "src": "luxor-karnak", "alt": { "en": "Avenue of ram-headed sphinxes leading to Karnak Temple pylons in Luxor" }, "credit": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "luxor-hatshepsut", "alt": { "en": "Terraced Mortuary Temple of Queen Hatshepsut beneath desert cliffs in Luxor" }, "credit": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "luxor-valley", "alt": { "en": "Panoramic view across the rocky hills of the Valley of the Kings, Luxor" }, "credit": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)" },
+      { "src": "luxor-tomb", "alt": { "en": "Vibrant ancient painted ceiling and hieroglyphs inside a royal tomb in Luxor" }, "credit": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "desert-4x4", "alt": { "en": "Scenic desert landscape along the route between the Red Sea and Nile Valley" }, "credit": "Dyaa Eldin Moustafa / Wikimedia Commons (CC0)" }
+    ],
+    "popular": 94,
+    "active": true,
+    "seo": {
+      "title": { "en": "Luxor Day Trip from Hurghada (Group & Private) | Viora" },
+      "description": { "en": "Visit Karnak Temple, Valley of the Kings, and Hatshepsut from Hurghada. Group, small group, or private tiers with free resort pickup." }
+    }
+  },
+  {
+    "slug": "cairo-day-trip",
+    "title": { "en": "Cairo Day Trip: Pyramids & Museum" },
+    "summary": { "en": "Bucket-list day trip to the Great Pyramids of Giza, the Sphinx, and your choice of the Egyptian Museum (Tahrir) or Grand Egyptian Museum (GEM)." },
+    "description": { "en": "Stand before the last surviving Wonder of the Ancient World on an expertly guided day trip from Hurghada to Cairo. Walk the Giza Plateau beside the Great Pyramids and the Sphinx, enjoy a sit-down lunch, and choose between the classic Egyptian Museum in Tahrir Square or upgrade to the new Grand Egyptian Museum beside Giza. Pickup from every resort area is included free." },
+    "category": "day-trip",
+    "tags": ["lunch", "history"],
+    "durationHours": 18,
+    "durationLabel": { "en": "Long day trip (~18 hours)" },
+    "includesPickupAllAreas": true,
+    "tiers": [
+      {
+        "id": "group",
+        "name": { "en": "Bus group" },
+        "description": { "en": "Air-conditioned overnight highway coach, Egyptologist guide, Pyramids, Tahrir Museum, and lunch." },
+        "price": { "type": "per_person", "adult": 70, "child": 42 }
+      },
+      {
+        "id": "small-group",
+        "name": { "en": "Small group (max 8)" },
+        "description": { "en": "Comfortable high-roof minibus with faster hotel pickups and relaxed monument pacing." },
+        "price": { "type": "per_person", "adult": 95, "child": 57 }
+      },
+      {
+        "id": "private",
+        "name": { "en": "Private car & guide" },
+        "description": { "en": "Private vehicle, two drivers, and dedicated Egyptologist tailored to your stops." },
+        "price": { "type": "per_person", "adult": 150, "child": 90 }
+      }
+    ],
+    "options": [
+      {
+        "id": "gem-upgrade",
+        "name": { "en": "Grand Egyptian Museum (GEM) instead of Tahrir Museum" },
+        "supplementPerPerson": 15
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Great Pyramids of Giza, panoramic viewpoint, and the Great Sphinx",
+        "Choose Egyptian Museum (Tahrir) included or upgrade to Grand Egyptian Museum (+€15)",
+        "Licensed Egyptologist guide and restaurant lunch included",
+        "Free pickup from Hurghada, El Gouna, Makadi Bay, Sahl Hasheesh, Soma Bay, and Safaga"
+      ]
+    },
+    "itinerary": [
+      { "time": "02:00", "text": { "en": "Hotel pickup along the Red Sea coast with reclining coach/minibus seats" } },
+      { "time": "08:30", "text": { "en": "Arrive in Cairo — visit Egyptian Museum (Tahrir) or Grand Egyptian Museum (if selected)" } },
+      { "time": "12:00", "text": { "en": "Buffet lunch overlooking Cairo / Giza" } },
+      { "time": "13:30", "text": { "en": "Guided visit to the Great Pyramids of Giza, panoramic ridge, and Great Sphinx" } },
+      { "time": "16:30", "text": { "en": "Depart Cairo for the return highway journey" } },
+      { "time": "22:30", "text": { "en": "Return drop-off at your resort" } }
+    ],
+    "included": {
+      "en": [
+        "Round-trip air-conditioned transport from ALL resort areas (no pickup supplement)",
+        "Licensed Egyptologist guide",
+        "Giza Plateau (Pyramids & Sphinx) and Egyptian Museum (Tahrir) entrance tickets",
+        "Sit-down restaurant lunch"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Drinks at lunch",
+        "Grand Egyptian Museum (GEM) upgrade (+€15/person — selectable above)",
+        "Optional ticket to enter inside the Great Pyramid chamber"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Total road journey is roughly 5.5–6 hours each way; bring a travel pillow and light sweatshirt for coach AC.",
+        "Request a breakfast box from your hotel the evening before departure.",
+        "Keep a photo or copy of your passport ready for highway checkpoints.",
+        "If travelling with very young kids, consider Luxor (shorter drive) or our Private tier."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Should I pick Tahrir Museum or upgrade to the Grand Egyptian Museum (GEM)?" },
+        "a": { "en": "Tahrir is classic and included in the base rate. GEM (+€15 sample supplement per person) is Egypt's brand-new museum right next to the Pyramids, cutting cross-city traffic." }
+      },
+      {
+        "q": { "en": "Do we have to visit souvenir shops?" },
+        "a": { "en": "Group buses may make one brief optional papyrus/perfume stop; Small Group and Private tiers skip shopping stops entirely on request." }
+      },
+      {
+        "q": { "en": "Can we book Cairo from Makadi Bay or El Gouna without a transfer fee?" },
+        "a": { "en": "Yes — pickup from all surrounding resorts is included free on Cairo day trips." }
+      }
+    ],
+    "images": [
+      { "src": "cairo-pyramids", "alt": { "en": "The Great Pyramids of Giza rising above golden Egyptian desert sand" }, "credit": "Ricardo Liberato / Wikimedia Commons (CC BY-SA 2.0)" },
+      { "src": "cairo-sphinx", "alt": { "en": "The Great Sphinx of Giza with pyramid backdrop under bright blue sky" }, "credit": "Petar Milošević / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "cairo-gem", "alt": { "en": "Modern monumental facade and plaza of the Grand Egyptian Museum near Giza" }, "credit": "REPÚBLICA DE COLOMBIA / Wikimedia Commons (Public domain)" },
+      { "src": "cairo-museum", "alt": { "en": "Historic pink neoclassical facade of the Egyptian Museum in Tahrir Square" }, "credit": "Diego Delso / Wikimedia Commons (CC BY-SA 3.0)" },
+      { "src": "luxor-tomb", "alt": { "en": "Ancient Egyptian art and royal reliefs preserved across millennia" }, "credit": "Diego Delso / Wikimedia Commons (CC BY-SA 4.0)" }
+    ],
+    "popular": 90,
+    "active": true,
+    "seo": {
+      "title": { "en": "Cairo Day Trip from Hurghada: Pyramids & GEM | Viora" },
+      "description": { "en": "Hurghada to Cairo day trip: Great Pyramids, Sphinx, and Tahrir or Grand Egyptian Museum option. Bus, small group, or private tiers." }
+    }
+  },
+  {
+    "slug": "hurghada-city-tour",
+    "title": { "en": "Hurghada City Tour" },
+    "summary": { "en": "Easy 3–4 hour local introduction to Hurghada: Al-Mina Grand Mosque, Hurghada Marina, fish market, Coptic Church, and Old Town souk." },
+    "description": { "en": "See the real Hurghada beyond the resort gates on a relaxed half-day guided tour. Visit the waterfront Al-Mina Grand Mosque, stroll Hurghada Marina and the lively local fish market, step inside Saint Shenouda Coptic Church, and browse El Dahar's traditional fruit and spice souk — with zero high-pressure shop stops." },
+    "category": "day-trip",
+    "tags": ["family", "non-swimmers", "history"],
+    "durationHours": 3.5,
+    "durationLabel": { "en": "3–4 hours" },
+    "timeSlots": [
+      { "id": "morning", "label": "09:30–13:00" },
+      { "id": "afternoon", "label": "15:00–18:30" }
+    ],
+    "tiers": [
+      {
+        "id": "group",
+        "name": { "en": "Guided city tour (min. 2 adults)" },
+        "description": { "en": "Air-conditioned vehicle, local guide, and bottled water. Minimum 2 adults per booking." },
+        "price": { "type": "per_person", "adult": 20, "child": 12, "minGuests": 2 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Al-Mina Grand Mosque beside the Red Sea waterfront",
+        "Hurghada Marina boulevard, traditional shipyard, and morning fish market",
+        "Saint Shenouda Coptic Church and El Dahar Old Town bazaar",
+        "Great windy-day alternative when boats cannot leave the marina"
+      ]
+    },
+    "itinerary": [
+      { "time": "+00:00", "text": { "en": "Hotel pickup and scenic drive toward Hurghada's waterfront" } },
+      { "time": "+00:30", "text": { "en": "Guided visit to Al-Mina Mosque, traditional boatyard, and fish market" } },
+      { "time": "+01:30", "text": { "en": "Stroll along Hurghada Marina boulevard with coffee break option" } },
+      { "time": "+02:15", "text": { "en": "Visit El Dahar Old Town, Coptic Church, and fresh fruit/spice market" } },
+      { "time": "+03:30", "text": { "en": "Drop-off directly back at your hotel" } }
+    ],
+    "included": {
+      "en": [
+        "Air-conditioned transport (free pickup in Hurghada)",
+        "Local guide in your chosen language",
+        "Bottled water",
+        "Modest cover-ups lent free for mosque visit if needed"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Personal purchases, café drinks, or snacks",
+        "Optional guide tip"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Minimum 2 adults applies — solo travellers are welcome and charged at the 2-adult minimum clearly shown in the calculator.",
+        "Wear shoulders and knees covered when entering the mosque and church (scarves/wraps provided free on site).",
+        "Completely unaffected by sea wind — ideal backup on windy days."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Can a solo traveller book Hurghada City Tour?" },
+        "a": { "en": "Yes. Because the vehicle and guide run on demand, a minimum charge of 2 adults (€40 sample base) applies and is shown clearly before booking." }
+      },
+      {
+        "q": { "en": "Will we be forced into souvenir shops?" },
+        "a": { "en": "No. You walk freely through El Dahar local fruit and spice stalls with your guide — no pressure shopping." }
+      },
+      {
+        "q": { "en": "Is the morning or afternoon slot better?" },
+        "a": { "en": "Morning catches the lively fish market; afternoon ends with golden light along Hurghada Marina." }
+      }
+    ],
+    "images": [
+      { "src": "hurghada-mosque", "alt": { "en": "Al-Mina Grand Mosque domes and minarets beside Hurghada Marina" }, "credit": "HansPeter / Wikimedia Commons (CC BY 3.0)" },
+      { "src": "hurghada-marina", "alt": { "en": "Yachts and palm-lined promenade at Hurghada Marina" }, "credit": "Amr F.Nagy / Wikimedia Commons (Public domain)" },
+      { "src": "area-el-gouna", "alt": { "en": "Red Sea coastal architecture and turquoise waterways" }, "credit": "Marc Ryckaert / Wikimedia Commons (CC BY 3.0)" },
+      { "src": "area-sahl-hasheesh", "alt": { "en": "Sunlit Red Sea promenade and arches near Hurghada" }, "credit": "Marc Ryckaert / Wikimedia Commons (CC BY 3.0)" },
+      { "src": "hero-red-sea", "alt": { "en": "Red Sea coastline views around Hurghada" }, "credit": "dronepicr / Wikimedia Commons (CC BY 2.0)" }
+    ],
+    "popular": 70,
+    "active": true,
+    "seo": {
+      "title": { "en": "Hurghada City Tour: Marina, Mosque & Old Town | Viora" },
+      "description": { "en": "3–4 hour guided Hurghada City Tour visiting Al-Mina Mosque, Marina, fish market, and El Dahar souk. Clear pricing and 24h free cancellation." }
+    }
+  },
+  {
+    "slug": "beach-horse-riding",
+    "title": { "en": "Beach Horse Riding" },
+    "summary": { "en": "Guided 1–2 hour desert-and-beach ride on well-cared-for Arabian horses, finishing with an optional splash in the Red Sea shallows (ages 8+)." },
+    "description": { "en": "Meet our calm, well-fed Arabian horses at a small private stable north of Hurghada and ride across quiet desert trails down to an uncrowded sandy beach. Beginners walk smoothly beside an experienced handler while experienced riders can enjoy a gentle trot or canter along the water's edge — including wading into the warm Red Sea shallows." },
+    "category": "desert",
+    "tags": ["adventure"],
+    "durationHours": 2,
+    "durationLabel": { "en": "1–2 hours (morning or sunset)" },
+    "timeSlots": [
+      { "id": "morning", "label": "08:00–10:00" },
+      { "id": "sunset", "label": "15:30–17:30" }
+    ],
+    "tiers": [
+      {
+        "id": "group",
+        "name": { "en": "Guided beach ride (age 8+)" },
+        "description": { "en": "1–2 hour guided desert and beach ride, riding helmet, and hotel transfer." },
+        "price": { "type": "per_person", "adult": 20, "child": 15 }
+      }
+    ],
+    "highlights": {
+      "en": [
+        "Ride along desert sands and right into the warm Red Sea shallows",
+        "Healthy, calm horses matched to beginner or experienced riders",
+        "Early morning or golden sunset slot to avoid midday heat",
+        "Helmets provided; small supervised riding groups"
+      ]
+    },
+    "itinerary": [
+      { "time": "+00:00", "text": { "en": "Hotel pickup and transfer to the coastal riding stable" } },
+      { "time": "+00:25", "text": { "en": "Meet your horse, helmet fitting, and brief riding check" } },
+      { "time": "+00:40", "text": { "en": "Ride across quiet desert tracks down to the open Red Sea beach" } },
+      { "time": "+01:15", "text": { "en": "Walk along the shoreline and wade into shallow clear water" } },
+      { "time": "+01:45", "text": { "en": "Return to stables for water/tea and drop-off at your hotel" } }
+    ],
+    "included": {
+      "en": [
+        "Round-trip hotel transfer (free in Hurghada)",
+        "1–2 hour guided ride matched to your skill level",
+        "Safety helmet and bottled water"
+      ]
+    },
+    "excluded": {
+      "en": [
+        "Optional photo/video taken by stable staff",
+        "Tips (optional)"
+      ]
+    },
+    "goodToKnow": {
+      "en": [
+        "Minimum rider age is 8 years for safety (children aged 8–11 pay the €15 sample child rate).",
+        "Wear long comfortable trousers or swimwear under shorts if wading in the sea, plus closed shoes.",
+        "Rider weight limit is 95 kg for the horses' welfare.",
+        "Great short morning or sunset activity that pairs easily with a beach day."
+      ]
+    },
+    "faqs": [
+      {
+        "q": { "en": "Can complete beginners join Beach Horse Riding?" },
+        "a": { "en": "Yes. Beginners are paired with calm horses and led at a relaxed walk by a stable guide." }
+      },
+      {
+        "q": { "en": "Can children under 8 ride?" },
+        "a": { "en": "For safety on open beaches, the minimum age is 8 years old. For younger children, we recommend Semi-Submarine or Orange Bay." }
+      },
+      {
+        "q": { "en": "Do the horses really go into the sea?" },
+        "a": { "en": "Yes! On calm tides, riders can wade bareback or saddled through the shallow shoreline water for a few minutes." }
+      }
+    ],
+    "images": [
+      { "src": "horse-beach-1", "alt": { "en": "Three riders on horseback walking along the shoreline under a golden sunset" }, "credit": "Benjamin Bellamy / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "horse-beach-2", "alt": { "en": "Horses wading happily through clear turquoise coastal shallows" }, "credit": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)" },
+      { "src": "desert-sunset", "alt": { "en": "Warm golden light across sandy desert trails near the coast" }, "credit": "Mustang Joe / Wikimedia Commons (CC0)" },
+      { "src": "area-sahl-hasheesh", "alt": { "en": "Quiet sandy bay along the Red Sea coastline" }, "credit": "Marc Ryckaert / Wikimedia Commons (CC BY 3.0)" },
+      { "src": "hero-red-sea", "alt": { "en": "Calm golden-hour sea along the Hurghada coast" }, "credit": "dronepicr / Wikimedia Commons (CC BY 2.0)" }
+    ],
+    "popular": 72,
+    "active": true,
+    "seo": {
+      "title": { "en": "Hurghada Beach Horse Riding (Desert & Sea) | Viora" },
+      "description": { "en": "1–2 hour guided beach and desert horse riding in Hurghada at sunrise or sunset (ages 8+). Clear sample prices, 24h free cancellation." }
+    }
+  }
+]

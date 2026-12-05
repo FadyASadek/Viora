@@ -1,0 +1,56 @@
+---
+import type { Lang } from '@/types/viora';
+import { SITE_CONFIG } from '@/lib/config';
+import { getAllPickupAreas, getAllTrips } from '@/lib/data';
+import { resolvePhotoMap } from '@/lib/imageUrls';
+import { SUPPORTED_LANGS, langPath, t } from '@/lib/i18n';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PlanMyDaysApp from '@/islands/PlanMyDaysApp';
+
+export function getStaticPaths() {
+  return SUPPORTED_LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const trips = getAllTrips();
+const areas = getAllPickupAreas();
+const coverKeys = trips.map((tr) => tr.images[0]?.src).filter((k): k is string => Boolean(k));
+const photos = await resolvePhotoMap(coverKeys);
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t(lang, 'nav.planMyDays')} — Hurghada Holiday Builder | Viora`}
+  description="Build a balanced day-by-day Hurghada excursion plan. Automatic rest days, no back-to-back long day trips, live group totals, and WhatsApp hand-off."
+>
+  <section class="bg-ink py-10 text-white on-dark sm:py-14">
+    <div class="container-viora">
+      <nav aria-label="Breadcrumb" class="mb-4 text-xs font-medium text-sky">
+        <ol class="m-0 flex items-center gap-2 list-none p-0">
+          <li><a href={langPath(lang)} class="text-sky no-underline hover:underline">Viora</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-white">{t(lang, 'nav.planMyDays')}</li>
+        </ol>
+      </nav>
+      <h1 class="text-white">{t(lang, 'home.plan.title')}</h1>
+      <p class="mt-3 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
+        {t(lang, 'home.plan.subtitle')}
+      </p>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-12">
+    <div class="container-viora">
+      <PlanMyDaysApp
+        client:load
+        lang={lang}
+        trips={trips}
+        areas={areas}
+        photos={photos}
+        basePath={SITE_CONFIG.basePath}
+        whatsappNumber={SITE_CONFIG.whatsappNumber}
+        showSampleBadge={SITE_CONFIG.showSampleBadge}
+      />
+    </div>
+  </section>
+</BaseLayout>

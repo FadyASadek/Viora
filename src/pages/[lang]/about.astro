@@ -1,0 +1,100 @@
+---
+import type { Lang } from '@/types/viora';
+import { SUPPORTED_LANGS, langPath, t } from '@/lib/i18n';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon, { type IconName } from '@/components/Icon.astro';
+
+export function getStaticPaths() {
+  return SUPPORTED_LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+
+const values: { icon: IconName; title: string; desc: string }[] = [
+  {
+    icon: 'check-circle',
+    title: 'Clear, single-source prices',
+    desc: 'Every boat rate, child age band, and resort transfer supplement is shown upfront before you ever send a booking message.',
+  },
+  {
+    icon: 'users',
+    title: 'Local Hurghada team',
+    desc: 'Direct coordination with licensed boats, desert guides, and Egyptologists on the ground — with English, German, and Russian support.',
+  },
+  {
+    icon: 'heart',
+    title: 'Respect for the Red Sea',
+    desc: 'We exclude dolphin pools, captive shows, and baby-lion photo sessions on purpose. Wildlife is observed respectfully in open water only.',
+  },
+];
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t(lang, 'footer.aboutLink')} — Local Hurghada Excursions | Viora`}
+  description="Meet Viora: transparent pricing, a local Red Sea team in Hurghada, and ethical wildlife standards with zero captive-animal activities."
+>
+  <section class="bg-ink py-10 text-white on-dark sm:py-14">
+    <div class="container-viora">
+      <nav aria-label="Breadcrumb" class="mb-4 text-xs font-medium text-sky">
+        <ol class="m-0 flex items-center gap-2 list-none p-0">
+          <li><a href={langPath(lang)} class="text-sky no-underline hover:underline">Viora</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-white">{t(lang, 'footer.aboutLink')}</li>
+        </ol>
+      </nav>
+      <h1 class="text-white">About Viora</h1>
+      <p class="mt-3 max-w-2xl text-base text-white/85 sm:text-lg">
+        Built in Hurghada to make booking Red Sea boat trips, desert safaris, and Egypt day trips
+        transparent, calm, and completely honest.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-12 sm:py-16">
+    <div class="container-viora max-w-4xl space-y-10">
+      <div class="card-viora p-6 sm:p-8">
+        <span class="rounded-full bg-sun px-3 py-1 text-xs font-extrabold uppercase text-ink">
+          Client content placeholder
+        </span>
+        <h2 class="mt-3 text-2xl font-bold text-ink">Our story</h2>
+        <p class="mt-3 text-base leading-relaxed text-muted">
+          [CLIENT STORY — Short authentic introduction from Viora&apos;s founder describing why he
+          started the company in Hurghada, his background in Red Sea tourism, and what guests can
+          expect from his team. No invented statistics or guest counts are displayed here.]
+        </p>
+      </div>
+
+      <div>
+        <h2>What we stand for</h2>
+        <div class="mt-6 grid gap-5 md:grid-cols-3">
+          {values.map((val) => (
+            <div class="card-viora p-6">
+              <span class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-sky text-ink">
+                <Icon name={val.icon} size={20} />
+              </span>
+              <h3 class="mt-4 text-lg font-bold text-ink">{val.title}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted">{val.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div class="card-viora border-2 border-dashed border-[#b6cde2] bg-mist/70 p-6 sm:p-8">
+        <h2 class="text-2xl font-bold text-ink">Meet the team</h2>
+        <p class="mt-2 text-sm leading-relaxed text-muted">
+          [TEAM PLACEHOLDER — Real photos and short bios of Viora&apos;s Hurghada captains, guides,
+          and WhatsApp coordinators will be added once the client supplies approved portraits.]
+        </p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <a href={langPath(lang, 'excursions/')} class="btn-primary">
+            Explore excursions
+          </a>
+          <a href={langPath(lang, 'contact/')} class="btn-outline">
+            Contact our team
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

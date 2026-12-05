@@ -1,0 +1,562 @@
+---
+import { Picture, getImage } from 'astro:assets';
+import type { Lang } from '@/types/viora';
+import { SITE_CONFIG } from '@/lib/config';
+import {
+  getAllFaqs,
+  getAllTrips,
+  getLandingPickupAreas,
+  getPopularTrips,
+} from '@/lib/data';
+import { getPhotoAsset } from '@/lib/images';
+import { SUPPORTED_LANGS, langPath, localize, t } from '@/lib/i18n';
+import { formatEur, getCategoryMinPrices } from '@/lib/pricing';
+import { buildWhatsAppUrl } from '@/lib/whatsapp';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import TripCard from '@/components/TripCard.astro';
+import Icon, { type IconName } from '@/components/Icon.astro';
+
+export function getStaticPaths() {
+  return SUPPORTED_LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const allTrips = getAllTrips();
+const popularTrips = getPopularTrips(6);
+const minPrices = getCategoryMinPrices(allTrips);
+const resortAreas = getLandingPickupAreas();
+const topFaqs = getAllFaqs().slice(0, 5);
+
+const heroAsset = getPhotoAsset('orange-bay-1')!;
+const heroPreload = await getImage({ src: heroAsset, width: 1200, format: 'webp', quality: 82 });
+
+const categoryTiles = [
+  {
+    key: 'sea' as const,
+    title: t(lang, 'nav.sea'),
+    desc: t(lang, 'home.categories.seaDesc'),
+    href: langPath(lang, 'excursions/sea-trips/'),
+    photo: getPhotoAsset('paradise-island-1')!,
+    min: minPrices.sea,
+  },
+  {
+    key: 'desert' as const,
+    title: t(lang, 'nav.desert'),
+    desc: t(lang, 'home.categories.desertDesc'),
+    href: langPath(lang, 'excursions/desert-safaris/'),
+    photo: getPhotoAsset('desert-sunset')!,
+    min: minPrices.desert,
+  },
+  {
+    key: 'private' as const,
+    title: t(lang, 'nav.private'),
+    desc: t(lang, 'home.categories.privateDesc'),
+    href: langPath(lang, 'excursions/private-boats/'),
+    photo: getPhotoAsset('speedboat-1')!,
+    min: minPrices.private,
+  },
+  {
+    key: 'day-trip' as const,
+    title: t(lang, 'nav.dayTrips'),
+    desc: t(lang, 'home.categories.dayTripDesc'),
+    href: langPath(lang, 'excursions/day-trips/'),
+    photo: getPhotoAsset('cairo-pyramids')!,
+    min: minPrices['day-trip'],
+  },
+];
+
+const whyItems: { icon: IconName; title: string; text: string }[] = [
+  { icon: 'car', title: t(lang, 'trust.pickup'), text: t(lang, 'home.why.pickupDesc') },
+  { icon: 'shield-check', title: t(lang, 'trust.cancel'), text: t(lang, 'home.why.cancelDesc') },
+  { icon: 'wallet', title: t(lang, 'trust.pay'), text: t(lang, 'home.why.payDesc') },
+  { icon: 'globe', title: t(lang, 'trust.guides'), text: t(lang, 'home.why.guidesDesc') },
+  { icon: 'check-circle', title: t(lang, 'trust.clearPrices'), text: t(lang, 'home.why.clearPricesDesc') },
+  { icon: 'wind', title: t(lang, 'trust.weather'), text: t(lang, 'home.why.weatherDesc') },
+];
+
+const decideCards = [
+  {
+    icon: 'compass' as IconName,
+    title: t(lang, 'home.decide.card1Title'),
+    text: t(lang, 'home.decide.card1Text'),
+  },
+  {
+    icon: 'users' as IconName,
+    title: t(lang, 'home.decide.card2Title'),
+    text: t(lang, 'home.decide.card2Text'),
+  },
+  {
+    icon: 'landmark' as IconName,
+    title: t(lang, 'home.decide.card3Title'),
+    text: t(lang, 'home.decide.card3Text'),
+  },
+];
+
+const areaPhotoKeys: Record<string, string> = {
+  'el-gouna': 'area-el-gouna',
+  'makadi-bay': 'area-makadi-bay',
+  'sahl-hasheesh': 'area-sahl-hasheesh',
+  'soma-bay': 'area-soma-bay',
+  safaga: 'area-safaga',
+};
+
+const whatsappHref = buildWhatsAppUrl(
+  'Hello Viora, I have a question about Hurghada excursions.',
+  SITE_CONFIG.whatsappNumber,
+);
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: topFaqs.map((faq) => ({
+    '@type': 'Question',
+    name: localize(faq.q, lang).value,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: localize(faq.a, lang).value,
+    },
+  })),
+};
+
+const tomorrowDate = new Date(Date.now() + 86_400_000).toISOString().slice(0, 10);
+const nextWeekDate = new Date(Date.now() + 8 * 86_400_000).toISOString().slice(0, 10);
+---
+
+<BaseLayout
+  lang={lang}
+  title={t(lang, 'site.defaultTitle')}
+  description={t(lang, 'site.defaultDescription')}
+  preloadImage={heroPreload.src}
+  jsonLd={faqLd}
+>
+  <section class="relative overflow-hidden bg-ink text-white on-dark">
+    <div class="absolute inset-0">
+      <Picture
+        src={heroAsset}
+        widths={[400, 800, 1200, 1600]}
+        sizes="100vw"
+        formats={['avif', 'webp']}
+        alt="Turquoise shallow lagoon and wooden jetty at Orange Bay on Giftun Island, Hurghada"
+        loading="eager"
+        fetchpriority="high"
+        class="h-full w-full object-cover"
+      />
+      <div class="absolute inset-0 bg-[#0B2545]/50" aria-hidden="true" />
+    </div>
+
+    <div class="container-viora relative z-10 py-14 sm:py-20 lg:py-24">
+      <div class="max-w-3xl">
+        <span class="inline-flex items-center gap-2 rounded-full bg-sun px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-ink">
+          {t(lang, 'home.hero.eyebrow')}
+        </span>
+
+        <h1 class="mt-4 text-white">{t(lang, 'home.hero.title')}</h1>
+
+        <p class="mt-4 max-w-2xl text-base leading-relaxed text-white/95 sm:text-lg">
+          {t(lang, 'home.hero.subtitle')}
+        </p>
+
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href={langPath(lang, 'excursions/')} class="btn-sun">
+            {t(lang, 'home.hero.ctaBrowse')}
+            <Icon name="arrow-right" size={17} />
+          </a>
+          <a
+            href={langPath(lang, 'plan-my-days/')}
+            class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border-2 border-white bg-ink/40 px-5 py-2.5 text-[0.9375rem] font-semibold text-white no-underline transition hover:bg-white hover:text-ink"
+          >
+            <Icon name="sparkles" size={17} />
+            {t(lang, 'home.hero.ctaPlan')}
+          </a>
+        </div>
+      </div>
+
+      <form
+        action={langPath(lang, 'excursions/')}
+        method="get"
+        class="mt-10 grid gap-3 rounded-[20px] bg-white p-4 text-ink shadow-[0_12px_32px_rgba(11,37,69,0.22)] sm:grid-cols-2 lg:grid-cols-12 lg:items-end"
+      >
+        <div class="lg:col-span-4">
+          <label for="hero-cat" class="mb-1 block text-xs font-bold uppercase tracking-wider text-muted">
+            {t(lang, 'home.search.category')}
+          </label>
+          <select id="hero-cat" name="cat" class="input-viora">
+            <option value="">{t(lang, 'home.search.allCategories')}</option>
+            <option value="sea">{t(lang, 'nav.sea')}</option>
+            <option value="desert">{t(lang, 'nav.desert')}</option>
+            <option value="private">{t(lang, 'nav.private')}</option>
+            <option value="day-trip">{t(lang, 'nav.dayTrips')}</option>
+          </select>
+        </div>
+
+        <div class="lg:col-span-3">
+          <label for="hero-date" class="mb-1 block text-xs font-bold uppercase tracking-wider text-muted">
+            {t(lang, 'home.search.date')}
+          </label>
+          <input
+            id="hero-date"
+            name="date"
+            type="date"
+            min={tomorrowDate}
+            value={tomorrowDate}
+            class="input-viora"
+          />
+        </div>
+
+        <div class="lg:col-span-3">
+          <label for="hero-guests" class="mb-1 block text-xs font-bold uppercase tracking-wider text-muted">
+            {t(lang, 'home.search.guests')}
+          </label>
+          <select id="hero-guests" name="guests" class="input-viora">
+            <option value="2">2</option>
+            <option value="1">1</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="6">6</option>
+          </select>
+        </div>
+
+        <div class="lg:col-span-2">
+          <button type="submit" class="btn-primary w-full">
+            {t(lang, 'home.search.submit')}
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section aria-label="Sample starting prices by category" class="border-b border-[#d8e5f0] bg-white">
+    <div class="container-viora grid grid-cols-1 gap-3 py-4 sm:grid-cols-2 lg:grid-cols-4">
+      {minPrices.sea && (
+        <a
+          href={langPath(lang, 'excursions/sea-trips/')}
+          class="flex items-center justify-between gap-2 rounded-[14px] bg-mist px-4 py-3 text-sm font-bold text-ink no-underline transition hover:bg-sky/45"
+        >
+          <span class="inline-flex items-center gap-2">
+            <Icon name="waves" size={18} class="text-sea" />
+            {t(lang, 'home.priceStrip.sea', { price: formatEur(minPrices.sea.amount, lang) })}
+          </span>
+          <Icon name="chevron-right" size={16} class="text-muted" />
+        </a>
+      )}
+      {minPrices.desert && (
+        <a
+          href={langPath(lang, 'excursions/desert-safaris/')}
+          class="flex items-center justify-between gap-2 rounded-[14px] bg-mist px-4 py-3 text-sm font-bold text-ink no-underline transition hover:bg-sky/45"
+        >
+          <span class="inline-flex items-center gap-2">
+            <Icon name="sun" size={18} class="text-sea" />
+            {t(lang, 'home.priceStrip.desert', { price: formatEur(minPrices.desert.amount, lang) })}
+          </span>
+          <Icon name="chevron-right" size={16} class="text-muted" />
+        </a>
+      )}
+      {minPrices.private && (
+        <a
+          href={langPath(lang, 'excursions/private-boats/')}
+          class="flex items-center justify-between gap-2 rounded-[14px] bg-mist px-4 py-3 text-sm font-bold text-ink no-underline transition hover:bg-sky/45"
+        >
+          <span class="inline-flex items-center gap-2">
+            <Icon name="ship" size={18} class="text-sea" />
+            {t(lang, 'home.priceStrip.private', { price: formatEur(minPrices.private.amount, lang) })}
+          </span>
+          <Icon name="chevron-right" size={16} class="text-muted" />
+        </a>
+      )}
+      {minPrices['day-trip'] && (
+        <a
+          href={langPath(lang, 'excursions/day-trips/')}
+          class="flex items-center justify-between gap-2 rounded-[14px] bg-mist px-4 py-3 text-sm font-bold text-ink no-underline transition hover:bg-sky/45"
+        >
+          <span class="inline-flex items-center gap-2">
+            <Icon name="landmark" size={18} class="text-sea" />
+            {t(lang, 'home.priceStrip.dayTrip', {
+              price: formatEur(minPrices['day-trip'].amount, lang),
+            })}
+          </span>
+          <Icon name="chevron-right" size={16} class="text-muted" />
+        </a>
+      )}
+    </div>
+  </section>
+
+  <section class="py-14 sm:py-16">
+    <div class="container-viora">
+      <div class="max-w-2xl">
+        <h2>{t(lang, 'home.categories.title')}</h2>
+        <p class="mt-2.5 text-base text-muted">{t(lang, 'home.categories.subtitle')}</p>
+      </div>
+
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {categoryTiles.map((tile) => (
+          <a
+            href={tile.href}
+            class="group relative flex min-h-[260px] flex-col justify-end overflow-hidden rounded-[20px] p-5 text-white no-underline shadow-[0_8px_24px_rgba(11,37,69,0.12)] on-dark"
+          >
+            <Picture
+              src={tile.photo}
+              widths={[400, 800]}
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+              formats={['avif', 'webp']}
+              alt={tile.title}
+              loading="lazy"
+              class="absolute inset-0 h-full w-full object-cover transition duration-300 group-hover:scale-[1.04]"
+            />
+            <div class="absolute inset-0 bg-[#0B2545]/50 transition group-hover:bg-[#0B2545]/45" aria-hidden="true" />
+            <div class="relative z-10">
+              {tile.min && (
+                <span class="inline-block rounded-full bg-sun px-3 py-1 text-xs font-extrabold text-ink">
+                  {t(lang, 'price.from', { price: formatEur(tile.min.amount, lang) })}
+                </span>
+              )}
+              <h3 class="mt-2.5 text-white">{tile.title}</h3>
+              <p class="mt-1.5 text-sm leading-snug text-white/90">{tile.desc}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-14 sm:py-16">
+    <div class="container-viora">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="max-w-2xl">
+          <h2>{t(lang, 'home.popular.title')}</h2>
+          <p class="mt-2.5 text-base text-muted">{t(lang, 'home.popular.subtitle')}</p>
+        </div>
+        <a href={langPath(lang, 'excursions/')} class="btn-outline">
+          {t(lang, 'home.popular.viewAll')}
+          <Icon name="arrow-right" size={16} />
+        </a>
+      </div>
+
+      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {popularTrips.map((trip, idx) => (
+          <TripCard trip={trip} lang={lang} priority={idx < 2} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 sm:py-16">
+    <div class="container-viora">
+      <div class="max-w-2xl">
+        <h2>{t(lang, 'home.why.title')}</h2>
+        <p class="mt-2.5 text-base text-muted">{t(lang, 'home.why.subtitle')}</p>
+      </div>
+
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {whyItems.map((item) => (
+          <div class="card-viora p-6">
+            <span class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-sky text-ink">
+              <Icon name={item.icon} size={20} />
+            </span>
+            <h3 class="mt-4 text-lg font-bold text-ink">{item.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{item.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-14 sm:py-16">
+    <div class="container-viora">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="max-w-2xl">
+          <h2>{t(lang, 'home.decide.title')}</h2>
+          <p class="mt-2.5 text-base text-muted">{t(lang, 'home.decide.subtitle')}</p>
+        </div>
+        <a href={langPath(lang, 'help-me-decide/')} class="btn-primary">
+          {t(lang, 'home.decide.cta')}
+          <Icon name="arrow-right" size={16} />
+        </a>
+      </div>
+
+      <div class="mt-8 grid gap-5 md:grid-cols-3">
+        {decideCards.map((card) => (
+          <a
+            href={langPath(lang, 'help-me-decide/')}
+            class="card-viora group flex flex-col p-6 text-inherit no-underline transition hover:-translate-y-0.5 hover:border-sea"
+          >
+            <span class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-mist text-sea">
+              <Icon name={card.icon} size={20} />
+            </span>
+            <h3 class="mt-4 text-lg font-bold text-ink group-hover:text-sea">{card.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{card.text}</p>
+            <span class="mt-auto inline-flex items-center gap-1 pt-4 text-sm font-bold text-sea">
+              {t(lang, 'home.decide.cta')}
+              <Icon name="arrow-right" size={15} />
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 sm:py-16">
+    <div class="container-viora">
+      <div class="card-viora overflow-hidden bg-ink p-7 text-white on-dark sm:p-10">
+        <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
+          <div class="lg:col-span-6">
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-sky px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-ink">
+              <Icon name="sparkles" size={14} />
+              {t(lang, 'nav.planMyDays')}
+            </span>
+            <h2 class="mt-4 text-white">{t(lang, 'home.plan.title')}</h2>
+            <p class="mt-3 text-base leading-relaxed text-white/85">
+              {t(lang, 'home.plan.subtitle')}
+            </p>
+          </div>
+
+          <form
+            action={langPath(lang, 'plan-my-days/')}
+            method="get"
+            class="grid gap-4 rounded-[20px] bg-white p-5 text-ink sm:grid-cols-2 lg:col-span-6"
+          >
+            <div>
+              <label for="teaser-arrival" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-muted">
+                {t(lang, 'home.plan.arrival')}
+              </label>
+              <input
+                id="teaser-arrival"
+                name="arrival"
+                type="date"
+                min={tomorrowDate}
+                value={tomorrowDate}
+                class="input-viora"
+              />
+            </div>
+            <div>
+              <label for="teaser-departure" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-muted">
+                {t(lang, 'home.plan.departure')}
+              </label>
+              <input
+                id="teaser-departure"
+                name="departure"
+                type="date"
+                min={tomorrowDate}
+                value={nextWeekDate}
+                class="input-viora"
+              />
+            </div>
+            <div class="sm:col-span-2">
+              <button type="submit" class="btn-sun w-full">
+                {t(lang, 'home.plan.cta')}
+                <Icon name="arrow-right" size={17} />
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-12">
+    <div class="container-viora">
+      <div class="rounded-[20px] border-2 border-dashed border-[#b6cde2] bg-mist/70 p-6 text-center sm:p-10">
+        <span class="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-full bg-white text-sea shadow-sm">
+          <Icon name="info" size={22} />
+        </span>
+        <h2 class="mt-4 text-2xl font-bold text-ink">{t(lang, 'home.reviews.title')}</h2>
+        <p class="mx-auto mt-2.5 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
+          {t(lang, 'home.reviews.note')}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 sm:py-16">
+    <div class="container-viora">
+      <div class="max-w-2xl">
+        <h2>{t(lang, 'home.areas.title')}</h2>
+        <p class="mt-2.5 text-base text-muted">{t(lang, 'home.areas.subtitle')}</p>
+      </div>
+
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        {resortAreas.map((area) => {
+          const areaName = localize(area.name, lang).value;
+          const areaPhoto = getPhotoAsset(areaPhotoKeys[area.slug] ?? 'hero-red-sea');
+          return (
+            <a
+              href={langPath(lang, `from/${area.slug}/`)}
+              class="card-viora group overflow-hidden text-inherit no-underline transition hover:-translate-y-0.5 hover:border-sea"
+            >
+              {areaPhoto && (
+                <div class="aspect-[16/10] w-full overflow-hidden">
+                  <Picture
+                    src={areaPhoto}
+                    widths={[400]}
+                    sizes="(max-width: 640px) 100vw, 20vw"
+                    formats={['avif', 'webp']}
+                    alt={areaName}
+                    loading="lazy"
+                    class="h-full w-full object-cover transition duration-300 group-hover:scale-[1.04]"
+                  />
+                </div>
+              )}
+              <div class="p-4">
+                <p class="m-0 text-xs font-semibold text-sea">
+                  {t(lang, 'price.plusPickup', {
+                    amount: formatEur(area.supplementPerBooking, lang),
+                  })}
+                </p>
+                <h3 class="mt-1 font-heading text-base font-bold text-ink group-hover:text-sea">
+                  {t(lang, 'home.areas.linkPrefix')} {areaName}
+                </h3>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-14 sm:py-16">
+    <div class="container-viora max-w-4xl">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <h2>{t(lang, 'home.faq.title')}</h2>
+        <a href={langPath(lang, 'faq/')} class="btn-outline text-sm">
+          {t(lang, 'home.faq.viewAll')}
+          <Icon name="arrow-right" size={15} />
+        </a>
+      </div>
+
+      <div class="mt-7 space-y-3">
+        {topFaqs.map((faq) => {
+          const qLoc = localize(faq.q, lang);
+          const aLoc = localize(faq.a, lang);
+          return (
+            <details class="card-viora overflow-hidden">
+              <summary class="flex min-h-[56px] items-center justify-between gap-4 px-5 py-4 font-heading text-base font-bold text-ink">
+                <span>{qLoc.value}</span>
+                <Icon name="chevron-down" size={19} class="faq-chevron text-sea transition-transform" />
+              </summary>
+              <div class="border-t border-[#e5eff7] px-5 py-4 text-sm leading-relaxed text-muted">
+                <p class="m-0">{aLoc.value}</p>
+              </div>
+            </details>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-ink py-14 text-white on-dark sm:py-16">
+    <div class="container-viora flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+      <div class="max-w-2xl">
+        <h2 class="text-white">{t(lang, 'home.finalCta.title')}</h2>
+        <p class="mt-2.5 text-base text-white/85">{t(lang, 'home.finalCta.subtitle')}</p>
+      </div>
+      <a
+        href={whatsappHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-whatsapp shrink-0 px-7 text-base"
+      >
+        <Icon name="message-circle" size={20} />
+        {t(lang, 'home.finalCta.button')}
+      </a>
+    </div>
+  </section>
+</BaseLayout>

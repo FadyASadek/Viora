@@ -1,0 +1,117 @@
+[
+  {
+    "group": "Booking & payment",
+    "q": {
+      "en": "How do I pay for my excursion?",
+      "de": "Wie bezahle ich meinen Ausflug?",
+      "ru": "Как оплатить экскурсию?"
+    },
+    "a": {
+      "en": "In this demo phase, no payment is taken online. When the service launches, you can reserve your date and pay in cash (EUR/USD/EGP) on pickup, with optional online card payment planned for a later phase.",
+      "de": "In dieser Demo-Phase erfolgt keine Online-Zahlung. Zum Start reservieren Sie Ihren Termin und zahlen bequem bei der Abholung; sichere Online-Zahlung folgt in einer späteren Phase.",
+      "ru": "На этапе демо онлайн-оплата не принимается. После запуска вы сможете бронировать дату и оплачивать наличными при посадке, а онлайн-оплата картой запланирована на следующем этапе."
+    }
+  },
+  {
+    "group": "Cancellation & weather",
+    "q": {
+      "en": "What is the cancellation policy?",
+      "de": "Wie lauten die Stornierungsbedingungen?",
+      "ru": "Какие условия отмены бронирования?"
+    },
+    "a": {
+      "en": "Free cancellation up to 24 hours before the excursion start time (sample policy — to be confirmed by Viora before launch). Simply message us on WhatsApp with your booking reference.",
+      "de": "Kostenlose Stornierung bis 24 Stunden vor Ausflugsbeginn (Beispielrichtlinie — wird vor dem Start bestätigt). Schreiben Sie uns einfach auf WhatsApp mit Ihrer Buchungsnummer.",
+      "ru": "Бесплатная отмена не позднее чем за 24 часа до начала экскурсии (примерные условия — будут подтверждены перед запуском). Достаточно написать нам в WhatsApp с номером брони."
+    }
+  },
+  {
+    "group": "Cancellation & weather",
+    "q": {
+      "en": "What happens if wind closes the marina?",
+      "de": "Was passiert, wenn die Marina wegen Wind geschlossen wird?",
+      "ru": "Что будет, если порт закроют из-за ветра?"
+    },
+    "a": {
+      "en": "All Red Sea boat and island departures follow Egyptian port authority safety decisions. If the marina closes due to wind, we offer a free date change or a full refund — no questions asked.",
+      "de": "Alle Bootsausflüge richten sich nach den Sicherheitsfreigaben der ägyptischen Hafenbehörde. Bei windbedingter Schließung bieten wir einen kostenlosen Ersatztermin oder volle Rückerstattung.",
+      "ru": "Все морские выходы зависят от разрешения береговой охраны Египта. Если порт закрыт из-за ветра, мы бесплатно переносим дату или возвращаем полную стоимость."
+    }
+  },
+  {
+    "group": "Pickup",
+    "q": {
+      "en": "Is hotel pickup included from my resort?",
+      "de": "Ist die Hotelabholung in meinem Urlaubsort inklusive?",
+      "ru": "Включён ли трансфер из моего отеля?"
+    },
+    "a": {
+      "en": "Pickup from all Hurghada hotels is free. For nearby resorts, a flat per-booking supplement applies: €10 for El Gouna, Makadi Bay, and Sahl Hasheesh; €20 for Soma Bay and Safaga. Luxor and Cairo day trips include pickup from all areas for free.",
+      "de": "Die Abholung aus allen Hotels in Hurghada ist kostenlos. Für umliegende Orte gilt eine Pauschale pro Buchung: 10 € für El Gouna, Makadi Bay und Sahl Hasheesh; 20 € für Soma Bay und Safaga. Bei Luxor- und Kairo-Touren ist die Abholung überall inklusive.",
+      "ru": "Трансфер из всех отелей Хургады бесплатный. Для соседних курортов действует фиксированная доплата за всю бронь: 10 € для Эль-Гуны, Макади Бэй и Сахл-Хашиш; 20 € для Сома Бэй и Сафаги. Для туров в Луксор и Каир трансфер бесплатный отовсюду."
+    }
+  },
+  {
+    "group": "Kids",
+    "q": {
+      "en": "How does child pricing work?",
+      "de": "Wie funktionieren die Kinderpreise?",
+      "ru": "Как рассчитываются детские цены?"
+    },
+    "a": {
+      "en": "Under our sample policy, children aged 0–5 travel free (no separate seat on private transfers), children aged 6–11 pay the child rate (around 60% of the adult price), and guests aged 12 and over pay the adult rate.",
+      "de": "In unserer Beispielrichtlinie reisen Kinder von 0–5 Jahren kostenlos (ohne eigenen Sitzplatz bei Privattransfers), Kinder von 6–11 zahlen den Kinderpreis (ca. 60 %) und ab 12 Jahren gilt der Erwachsenenpreis.",
+      "ru": "По нашим примерным условиям дети 0–5 лет едут бесплатно (без отдельного места в индивидуальном трансфере), дети 6–11 лет — по детскому тарифу (около 60%), а с 12 лет — по взрослому тарифу."
+    }
+  },
+  {
+    "group": "Booking & payment",
+    "q": { "en": "Why do prices say 'Sample price'?" },
+    "a": { "en": "This website is an interactive client demo for Viora. All figures are realistic market-range sample prices that will be replaced with Viora's final confirmed price list before public launch." }
+  },
+  {
+    "group": "Booking & payment",
+    "q": { "en": "Do I need to create an account to book?" },
+    "a": { "en": "Never. Calculate your exact price, enter your hotel and contact details, and send your booking directly via WhatsApp or email in under two minutes." }
+  },
+  {
+    "group": "Pickup",
+    "q": { "en": "When will I receive my exact hotel pickup time?" },
+    "a": { "en": "Our transfer team sends your exact pickup window and driver details on WhatsApp the evening before your trip, normally by 20:00 local time." }
+  },
+  {
+    "group": "Pickup",
+    "q": { "en": "Where does the driver meet us at the hotel?" },
+    "a": { "en": "Outside your hotel's main reception or security gate depending on your resort's vehicle rules. We confirm the exact meeting point when sending your pickup time." }
+  },
+  {
+    "group": "Kids",
+    "q": { "en": "Which excursions are best for toddlers and non-swimmers?" },
+    "a": { "en": "The Semi-Submarine and Private Glass-Bottom Boat let children see Red Sea coral reefs while staying completely dry. Orange Bay also has calm, waist-deep sandy shallows suitable for families." }
+  },
+  {
+    "group": "Safety",
+    "q": { "en": "Do you offer dolphin pools or captive-animal encounters?" },
+    "a": { "en": "No. Viora excludes dolphin shows, captive pools, and baby-lion photo sessions on purpose. Our Dolphin House trip looks only for wild dolphins in open water, with strict respect for wildlife — which also means sightings are never guaranteed." }
+  },
+  {
+    "group": "Safety",
+    "q": { "en": "Is snorkelling equipment and life jacket included?" },
+    "a": { "en": "Yes. All sea trips with snorkelling stops include sanitised masks, snorkels, fins, and life jackets for both adults and children." }
+  },
+  {
+    "group": "Day trips",
+    "q": { "en": "What is the difference between Group, Small group, and Private for Luxor and Cairo?" },
+    "a": { "en": "Group uses a modern air-conditioned coach and keeps the price lowest. Small group travels in a faster minibus with fewer hotel stops and more time at each monument. Private gives your party its own car, driver, and licensed Egyptologist at your own pace." }
+  },
+  {
+    "group": "Day trips",
+    "q": { "en": "Should we pick the Egyptian Museum (Tahrir) or the Grand Egyptian Museum (GEM) in Cairo?" },
+    "a": { "en": "Tahrir Square is the historic downtown museum included in our base Cairo price. Upgrading to the Grand Egyptian Museum (+€15 sample supplement per person) places you right beside the Giza plateau inside Egypt's newest flagship museum galleries." }
+  },
+  {
+    "group": "Day trips",
+    "q": { "en": "Do I need my passport for Luxor or Cairo day trips?" },
+    "a": { "en": "Yes. Egyptian highway checkpoints require tourist passport details in advance and your physical passport (or clear photo copy as advised at confirmation) on the day of travel." }
+  }
+]

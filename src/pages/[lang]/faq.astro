@@ -1,0 +1,108 @@
+---
+import type { Lang } from '@/types/viora';
+import { SITE_CONFIG } from '@/lib/config';
+import { getAllFaqs, getFaqGroups } from '@/lib/data';
+import { SUPPORTED_LANGS, langPath, localize, t } from '@/lib/i18n';
+import { buildWhatsAppUrl } from '@/lib/whatsapp';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+
+export function getStaticPaths() {
+  return SUPPORTED_LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const groups = getFaqGroups();
+const allFaqs = getAllFaqs();
+const whatsappHref = buildWhatsAppUrl(
+  'Hello Viora, I have a question not listed on the FAQ page.',
+  SITE_CONFIG.whatsappNumber,
+);
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: allFaqs.map((faq) => ({
+    '@type': 'Question',
+    name: localize(faq.q, lang).value,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: localize(faq.a, lang).value,
+    },
+  })),
+};
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t(lang, 'footer.faq')} — Hurghada Excursions | Viora`}
+  description="Clear answers on booking, hotel pickup supplements, child pricing, 24h free cancellation, windy marina weather guarantee, and Luxor/Cairo day trips."
+  jsonLd={faqLd}
+>
+  <section class="bg-ink py-10 text-white on-dark sm:py-14">
+    <div class="container-viora">
+      <nav aria-label="Breadcrumb" class="mb-4 text-xs font-medium text-sky">
+        <ol class="m-0 flex items-center gap-2 list-none p-0">
+          <li><a href={langPath(lang)} class="text-sky no-underline hover:underline">Viora</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-white">{t(lang, 'footer.faq')}</li>
+        </ol>
+      </nav>
+      <h1 class="text-white">Frequently Asked Questions</h1>
+      <p class="mt-3 max-w-2xl text-base text-white/85 sm:text-lg">
+        Everything you need to know about pickup areas, child age bands, free 24-hour cancellation,
+        and weather guarantees in Hurghada.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14">
+    <div class="container-viora max-w-4xl space-y-10">
+      {groups.map(({ group, items }) => (
+        <section>
+          <h2 class="text-2xl font-bold text-ink">{group}</h2>
+          <div class="mt-4 space-y-3">
+            {items.map((faq) => {
+              const qLoc = localize(faq.q, lang);
+              const aLoc = localize(faq.a, lang);
+              return (
+                <details class="card-viora overflow-hidden">
+                  <summary class="flex min-h-[56px] items-center justify-between gap-4 px-5 py-4 font-heading text-base font-bold text-ink">
+                    <span>{qLoc.value}</span>
+                    <Icon name="chevron-down" size={19} class="faq-chevron text-sea transition-transform" />
+                  </summary>
+                  <div class="border-t border-[#e5eff7] px-5 py-4 text-sm leading-relaxed text-muted">
+                    <p class="m-0">{aLoc.value}</p>
+                    {aLoc.isFallback && (
+                      <p class="m-0 mt-2 text-xs italic text-muted">
+                        {t(lang, 'badge.translationSoon')}
+                      </p>
+                    )}
+                  </div>
+                </details>
+              );
+            })}
+          </div>
+        </section>
+      ))}
+
+      <div class="card-viora flex flex-col items-start justify-between gap-4 bg-ink p-6 text-white on-dark sm:flex-row sm:items-center sm:p-8">
+        <div>
+          <h2 class="text-2xl text-white">Still have a question?</h2>
+          <p class="m-0 mt-1.5 text-sm text-white/85">
+            Message our Hurghada team directly on WhatsApp for a quick answer.
+          </p>
+        </div>
+        <a
+          href={whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-whatsapp shrink-0"
+        >
+          <Icon name="message-circle" size={18} />
+          {t(lang, 'whatsapp.ask')}
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

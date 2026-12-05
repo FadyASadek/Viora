@@ -1,0 +1,304 @@
+---
+import type { Lang, Trip } from '@/types/viora';
+import { SITE_CONFIG } from '@/lib/config';
+import { getAllPickupAreas, getAllTrips, getRelatedTrips } from '@/lib/data';
+import { resolvePhotoMap } from '@/lib/imageUrls';
+import { getCalculatorLabels } from '@/lib/islandLabels';
+import {
+  SUPPORTED_LANGS,
+  getCategorySlug,
+  langPath,
+  localize,
+  t,
+} from '@/lib/i18n';
+import { getTripFromPrice } from '@/lib/pricing';
+import { buildQuickTripInquiry } from '@/lib/whatsapp';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import TripCard from '@/components/TripCard.astro';
+import Icon from '@/components/Icon.astro';
+import TripGallery from '@/islands/TripGallery';
+import PriceCalculator from '@/islands/PriceCalculator';
+
+export function getStaticPaths() {
+  const trips = getAllTrips();
+  return SUPPORTED_LANGS.flatMap((lang) =>
+    trips.map((trip) => ({
+      params: { lang, slug: trip.slug },
+      props: { trip },
+    })),
+  );
+}
+
+const lang = Astro.params.lang as Lang;
+const { trip } = Astro.props as { trip: Trip };
+const areas = getAllPickupAreas();
+const relatedTrips = getRelatedTrips(trip, 3);
+
+const imageKeys = trip.images.map((img) => img.src);
+const photoMap = await resolvePhotoMap(imageKeys);
+
+const galleryItems = trip.images.map((img) => ({
+  key: img.src,
+  alt: localize(img.alt, lang).value,
+  credit: img.credit,
+  photo: photoMap[img.src] ?? null,
+}));
+
+const titleLoc = localize(trip.title, lang);
+const summaryLoc = localize(trip.summary, lang);
+const descLoc = localize(trip.description, lang);
+const durationLoc = localize(trip.durationLabel, lang);
+const highlightsLoc = localize(trip.highlights, lang);
+const includedLoc = localize(trip.included, lang);
+const excludedLoc = localize(trip.excluded, lang);
+const goodToKnowLoc = localize(trip.goodToKnow, lang);
+const seoTitleLoc = localize(trip.seo.title, lang);
+const seoDescLoc = localize(trip.seo.description, lang);
+
+const categoryLabelKey: Record<Trip['category'], string> = {
+  sea: 'nav.sea',
+  desert: 'nav.desert',
+  private: 'nav.private',
+  'day-trip': 'nav.dayTrips',
+};
+
+const categoryUrl = langPath(lang, `excursions/${getCategorySlug(trip.category)}/`);
+const fromPrice = getTripFromPrice(trip);
+const coverPhoto = galleryItems[0]?.photo;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Viora', item: `${SITE_CONFIG.siteUrl}${langPath(lang)}` },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: t(lang, categoryLabelKey[trip.category]),
+        item: `${SITE_CONFIG.siteUrl}${categoryUrl}`,
+      },
+      { '@type': 'ListItem', position: 3, name: titleLoc.value },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'TouristTrip',
+    name: titleLoc.value,
+    description: descLoc.value,
+    touristType: trip.tags,
+    image: coverPhoto ? `${SITE_CONFIG.siteUrl}${coverPhoto.fullSrc}` : undefined,
+    offers: trip.tiers.map((tier) => ({
+      '@type': 'Offer',
+      name: localize(tier.name, lang).value,
+      price: tier.price.type === 'per_group' ? tier.price.group : tier.price.adult,
+      priceCurrency: 'EUR',
+      availability: 'https://schema.org/InStock',
+      url: `${SITE_CONFIG.siteUrl}${langPath(lang, `excursions/${trip.slug}/`)}`,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: trip.faqs.map((faq) => ({
+      '@type': 'Question',
+      name: localize(faq.q, lang).value,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: localize(faq.a, lang).value,
+      },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  lang={lang}
+  title={seoTitleLoc.value}
+  description={seoDescLoc.value}
+  stickyFromEur={fromPrice.amount}
+  stickyBookHref="#booking-panel"
+  whatsappMessage={buildQuickTripInquiry(titleLoc.value)}
+  ogImage={coverPhoto?.src}
+  jsonLd={jsonLd}
+>
+  <article class="py-8 sm:py-10">
+    <div class="container-viora">
+      <nav aria-label="Breadcrumb" class="mb-4 text-xs font-medium text-muted">
+        <ol class="m-0 flex flex-wrap items-center gap-2 list-none p-0">
+          <li>
+            <a href={langPath(lang)} class="text-sea no-underline hover:underline">Viora</a>
+          </li>
+          <li aria-hidden="true">/</li>
+          <li>
+            <a href={langPath(lang, 'excursions/')} class="text-sea no-underline hover:underline">
+              {t(lang, 'catalogue.title')}
+            </a>
+          </li>
+          <li aria-hidden="true">/</li>
+          <li>
+            <a href={categoryUrl} class="text-sea no-underline hover:underline">
+              {t(lang, categoryLabelKey[trip.category])}
+            </a>
+          </li>
+          <li aria-hidden="true">/</li>
+          <li class="text-ink font-semibold">{titleLoc.value}</li>
+        </ol>
+      </nav>
+
+      <header class="mb-6">
+        <div class="flex flex-wrap items-center gap-2">
+          <a
+            href={categoryUrl}
+            class="rounded-full bg-sky px-3 py-1 text-xs font-bold text-ink no-underline"
+          >
+            {t(lang, categoryLabelKey[trip.category])}
+          </a>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink border border-[#dce8f2]">
+            <Icon name="clock" size={14} class="text-sea" />
+            {durationLoc.value}
+          </span>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink border border-[#dce8f2]">
+            <Icon name="globe" size={14} class="text-sea" />
+            {t(lang, 'trip.guideLanguages')}
+          </span>
+        </div>
+
+        <h1 data-trip-page-title class="mt-3 text-ink">{titleLoc.value}</h1>
+        <p class="mt-3 max-w-3xl text-base leading-relaxed text-muted sm:text-lg">
+          {summaryLoc.value}
+        </p>
+
+        {titleLoc.isFallback && (
+          <p class="mt-2 inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-medium text-muted border border-[#dce8f2]">
+            <Icon name="info" size={14} class="text-sea" />
+            {t(lang, 'badge.translationSoon')}
+          </p>
+        )}
+      </header>
+
+      <TripGallery
+        client:load
+        items={galleryItems}
+        openLabel={t(lang, 'trip.viewGallery')}
+        photoOfTemplate={t(lang, 'trip.photoOf')}
+      />
+
+      <div class="mt-10 grid gap-8 lg:grid-cols-12 lg:items-start">
+        <section class="card-viora p-6 sm:p-7 lg:col-span-7 xl:col-span-8">
+          <h2 class="text-2xl font-bold text-ink">{t(lang, 'trip.highlights')}</h2>
+          <p class="mt-3 text-[1.05rem] leading-relaxed text-muted">{descLoc.value}</p>
+          <ul class="mt-5 space-y-2.5 list-none p-0">
+            {highlightsLoc.value.map((bullet) => (
+              <li class="flex items-start gap-3 text-[0.95rem] text-ink">
+                <span class="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky text-ink">
+                  <Icon name="check" size={14} />
+                </span>
+                <span>{bullet}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <aside class="lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-6 lg:sticky lg:top-[92px] xl:col-span-4 xl:col-start-9">
+          <PriceCalculator
+            client:load
+            lang={lang}
+            trip={trip}
+            areas={areas}
+            basePath={SITE_CONFIG.basePath}
+            whatsappNumber={SITE_CONFIG.whatsappNumber}
+            showSampleBadge={SITE_CONFIG.showSampleBadge}
+            labels={getCalculatorLabels(lang)}
+          />
+        </aside>
+
+        <div class="space-y-8 lg:col-span-7 xl:col-span-8">
+          <section class="card-viora p-6 sm:p-7">
+            <h2 class="text-2xl font-bold text-ink">{t(lang, 'trip.itinerary')}</h2>
+            <ol class="mt-5 space-y-4 list-none p-0 border-l-2 border-sky pl-5 ml-2">
+              {trip.itinerary.map((step) => (
+                <li class="relative">
+                  <span
+                    aria-hidden="true"
+                    class="absolute -left-[27px] top-1.5 h-3 w-3 rounded-full border-2 border-sea bg-white"
+                  />
+                  <span class="block font-heading text-sm font-extrabold text-sea">
+                    {step.time}
+                  </span>
+                  <p class="m-0 mt-0.5 text-[0.95rem] text-ink">
+                    {localize(step.text, lang).value}
+                  </p>
+                </li>
+              ))}
+            </ol>
+          </section>
+
+          <section class="grid gap-5 sm:grid-cols-2">
+            <div class="card-viora p-6">
+              <h2 class="text-xl font-bold text-ink">{t(lang, 'trip.included')}</h2>
+              <ul class="mt-4 space-y-2.5 list-none p-0 text-sm text-ink">
+                {includedLoc.value.map((item) => (
+                  <li class="flex items-start gap-2.5">
+                    <Icon name="check" size={17} class="mt-0.5 text-sea" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div class="card-viora p-6">
+              <h2 class="text-xl font-bold text-ink">{t(lang, 'trip.notIncluded')}</h2>
+              <ul class="mt-4 space-y-2.5 list-none p-0 text-sm text-muted">
+                {excludedLoc.value.map((item) => (
+                  <li class="flex items-start gap-2.5">
+                    <Icon name="x" size={17} class="mt-0.5 text-muted" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+
+          <section class="card-viora p-6 sm:p-7">
+            <h2 class="text-2xl font-bold text-ink">{t(lang, 'trip.goodToKnow')}</h2>
+            <ul class="mt-4 space-y-3 list-none p-0 text-[0.95rem] text-ink">
+              {goodToKnowLoc.value.map((note) => (
+                <li class="flex items-start gap-2.5">
+                  <Icon name="info" size={18} class="mt-0.5 text-sea" />
+                  <span>{note}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-bold text-ink">{t(lang, 'trip.faq')}</h2>
+            <div class="mt-4 space-y-3">
+              {trip.faqs.map((faq) => (
+                <details class="card-viora overflow-hidden">
+                  <summary class="flex min-h-[54px] items-center justify-between gap-4 px-5 py-3.5 font-heading text-base font-bold text-ink">
+                    <span>{localize(faq.q, lang).value}</span>
+                    <Icon name="chevron-down" size={18} class="faq-chevron text-sea transition-transform" />
+                  </summary>
+                  <div class="border-t border-[#e5eff7] px-5 py-4 text-sm leading-relaxed text-muted">
+                    <p class="m-0">{localize(faq.a, lang).value}</p>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="mt-14 border-t border-[#d8e5f0] pt-12">
+        <h2>{t(lang, 'trip.related')}</h2>
+        <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {relatedTrips.map((rel) => (
+            <TripCard trip={rel} lang={lang} />
+          ))}
+        </div>
+      </section>
+    </div>
+  </article>
+</BaseLayout>

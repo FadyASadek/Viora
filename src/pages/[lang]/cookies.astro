@@ -1,0 +1,60 @@
+---
+import type { Lang } from '@/types/viora';
+import { SUPPORTED_LANGS, langPath } from '@/lib/i18n';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+export function getStaticPaths() {
+  return SUPPORTED_LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+---
+
+<BaseLayout
+  lang={lang}
+  title="Cookie Notice (Draft) | Viora"
+  description="Draft cookie and browser storage notice for Viora Hurghada Excursions."
+>
+  <section class="py-12">
+    <div class="container-viora max-w-3xl space-y-6">
+      <div class="rounded-[14px] border-2 border-ink bg-sun px-4 py-3 text-xs font-extrabold uppercase tracking-wider text-ink">
+        Draft — to be reviewed by the client before public launch
+      </div>
+
+      <article class="card-viora p-6 sm:p-10 space-y-5">
+        <h1>Cookie &amp; Browser Storage Notice</h1>
+
+        <h2 class="text-xl">1. No tracking or advertising cookies</h2>
+        <p class="text-sm leading-relaxed text-muted">
+          This demo website uses zero advertising trackers, zero third-party analytics scripts, and
+          sets no marketing cookies. Therefore no intrusive cookie consent banner is shown.
+        </p>
+
+        <h2 class="text-xl">2. Local browser storage used by demo features</h2>
+        <ul class="space-y-2 text-sm text-muted pl-5">
+          <li>
+            <code>viora_demo_trip_overrides_v1</code> (<code>localStorage</code>): stores temporary
+            price/title edits made inside the browser-only Admin Preview page until reset.
+          </li>
+          <li>
+            <code>viora_demo_last_booking_v1</code> (<code>sessionStorage</code>): passes your demo
+            booking summary to the demo confirmation screen in the current tab.
+          </li>
+        </ul>
+
+        <h2 class="text-xl">3. Future analytics</h2>
+        <p class="text-sm leading-relaxed text-muted">
+          If privacy-friendly analytics (such as Plausible or Cloudflare Web Analytics) are added in
+          a future phase, this notice will be updated and a consent banner will only be introduced if
+          a tool requires cookies.
+        </p>
+
+        <p class="pt-4">
+          <a href={langPath(lang, 'privacy/')} class="text-sm font-semibold text-sea">
+            Read our Privacy Policy →
+          </a>
+        </p>
+      </article>
+    </div>
+  </section>
+</BaseLayout>

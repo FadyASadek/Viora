@@ -1,0 +1,68 @@
+---
+import type { Lang } from '@/types/viora';
+import { SITE_CONFIG } from '@/lib/config';
+import { SUPPORTED_LANGS, langPath } from '@/lib/i18n';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+export function getStaticPaths() {
+  return SUPPORTED_LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+---
+
+<BaseLayout
+  lang={lang}
+  title="Terms & Conditions (Draft) | Viora"
+  description="Draft booking terms, cancellation policy, child pricing, and marine weather rules for Viora Hurghada Excursions."
+>
+  <section class="py-12">
+    <div class="container-viora max-w-3xl space-y-6">
+      <div class="rounded-[14px] border-2 border-ink bg-sun px-4 py-3 text-xs font-extrabold uppercase tracking-wider text-ink">
+        Draft — to be reviewed by the client before public launch
+      </div>
+
+      <article class="card-viora p-6 sm:p-10 space-y-5">
+        <h1>Terms &amp; Conditions</h1>
+        <p class="text-sm text-muted">
+          Operator: [COMPANY LEGAL NAME · LICENCE NO.] · Hurghada, Red Sea, Egypt ·{' '}
+          {SITE_CONFIG.email}
+        </p>
+
+        <h2 class="text-xl">1. Demo status &amp; sample prices</h2>
+        <p class="text-sm leading-relaxed text-muted">
+          Prices shown during this pre-contract demo are illustrative market samples clearly marked
+          &ldquo;Sample price&rdquo;. No binding contract is formed and no money is collected on
+          this demo website.
+        </p>
+
+        <h2 class="text-xl">2. Free 24-hour cancellation (sample policy)</h2>
+        <p class="text-sm leading-relaxed text-muted">
+          Guests may reschedule or cancel free of charge up to 24 hours before the excursion&apos;s
+          scheduled start time. Final cancellation windows will be confirmed by [COMPANY LEGAL NAME]
+          prior to launch.
+        </p>
+
+        <h2 class="text-xl">3. Weather guarantee for sea trips</h2>
+        <p class="text-sm leading-relaxed text-muted">
+          All Red Sea marine departures are subject to Egyptian port authority safety clearance. If
+          the marina is closed due to wind or sea state, guests may choose a free alternative date
+          or a full refund.
+        </p>
+
+        <h2 class="text-xl">4. Child policy &amp; wildlife note</h2>
+        <p class="text-sm leading-relaxed text-muted">
+          Sample child bands: ages 0–5 free (no separate seat on private transfers), ages 6–11 child
+          rate, ages 12+ adult rate. On wild dolphin trips, sightings are natural and never
+          guaranteed.
+        </p>
+
+        <p class="pt-4">
+          <a href={langPath(lang, 'faq/')} class="text-sm font-semibold text-sea">
+            Read our FAQ →
+          </a>
+        </p>
+      </article>
+    </div>
+  </section>
+</BaseLayout>

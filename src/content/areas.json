@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "hurghada",
+    "name": { "en": "Hurghada (all hotels)", "de": "Hurghada (alle Hotels)", "ru": "Хургада (все отели)" },
+    "supplementPerBooking": 0,
+    "distanceFromCenterKm": 0,
+    "direction": "center",
+    "landingPage": false,
+    "intro": {
+      "en": "Hotel pickup inside Hurghada city and hotel strip is free on every excursion."
+    },
+    "typicalPickupNote": {
+      "en": "Usually 15–30 minutes before the departure time. Exact pickup time is confirmed the evening before."
+    }
+  },
+  {
+    "slug": "el-gouna",
+    "name": { "en": "El Gouna", "de": "El Gouna", "ru": "Эль-Гуна" },
+    "supplementPerBooking": 10,
+    "distanceFromCenterKm": 25,
+    "direction": "north",
+    "landingPage": true,
+    "intro": {
+      "en": "Staying in El Gouna's lagoon resorts? Every Viora sea trip, desert safari, private charter, and history day trip picks up directly from your hotel gate with one transparent €10 transfer supplement per booking — never per person. Luxor and Cairo day trips include El Gouna pickup at no extra cost."
+    },
+    "typicalPickupNote": {
+      "en": "Pickup from El Gouna hotels is typically 25–35 minutes earlier than central Hurghada departures (around 07:20–07:40 for 08:00 marina departures)."
+    },
+    "faqs": [
+      {
+        "q": { "en": "Is the €10 El Gouna supplement charged per person or per booking?" },
+        "a": { "en": "Per booking, not per person. Whether you are a couple or a family of four, the round-trip transfer supplement from El Gouna is a flat €10 total." }
+      },
+      {
+        "q": { "en": "Do drivers enter El Gouna resort gates?" },
+        "a": { "en": "Yes. Send your hotel name and room number when booking so our transfer team clears the El Gouna security gate smoothly and meets you at your hotel reception." }
+      },
+      {
+        "q": { "en": "Does Luxor or Cairo pickup from El Gouna cost extra?" },
+        "a": { "en": "No. Full-day excursions to Luxor and Cairo include pickup from El Gouna at zero extra charge." }
+      }
+    ]
+  },
+  {
+    "slug": "makadi-bay",
+    "name": { "en": "Makadi Bay", "de": "Makadi Bay", "ru": "Макади Бэй" },
+    "supplementPerBooking": 10,
+    "distanceFromCenterKm": 32,
+    "direction": "south",
+    "landingPage": true,
+    "intro": {
+      "en": "Makadi Bay sits right between Hurghada's southern marinas and the desert mountains, making it an easy starting point for island boat trips, family semi-submarine rides, and sunset quad safaris. We charge a single €10 per-booking transfer supplement for Makadi Bay hotels, and pickup for Luxor and Cairo day trips is included free."
+    },
+    "typicalPickupNote": {
+      "en": "Pickup from Makadi Bay hotels usually runs 30–40 minutes before marina departure (around 07:15–07:35 for morning boat trips)."
+    },
+    "faqs": [
+      {
+        "q": { "en": "How long is the drive from Makadi Bay to the Hurghada marina?" },
+        "a": { "en": "Normally 30 to 40 minutes in an air-conditioned minibus or private car depending on your exact resort inside Makadi Bay." }
+      },
+      {
+        "q": { "en": "Is Makadi Bay good for families booking Orange Bay or Semi-Submarine?" },
+        "a": { "en": "Yes. Both trips have calm boarding and clear child pricing (0–5 free, 6–11 child rate), and your flat €10 booking transfer covers the whole family." }
+      },
+      {
+        "q": { "en": "Do Luxor and Cairo buses pick up directly in Makadi Bay?" },
+        "a": { "en": "Yes, directly from your hotel gate or lobby, with no pickup supplement." }
+      }
+    ]
+  },
+  {
+    "slug": "sahl-hasheesh",
+    "name": { "en": "Sahl Hasheesh", "de": "Sahl Hasheesh", "ru": "Сахл-Хашиш" },
+    "supplementPerBooking": 10,
+    "distanceFromCenterKm": 22,
+    "direction": "south",
+    "landingPage": true,
+    "intro": {
+      "en": "Just 20 minutes south of Hurghada, Sahl Hasheesh gives couples and families quick access to Giftun Island reefs, private speedboats, and desert sunset tours. Pickup from any Sahl Hasheesh resort carries a clear €10 per-booking supplement, and Luxor or Cairo day trips include pickup free."
+    },
+    "typicalPickupNote": {
+      "en": "Pickup from Sahl Hasheesh hotels is generally 25–30 minutes before marina boarding (around 07:25–07:40 for 08:00 sea trips)."
+    },
+    "faqs": [
+      {
+        "q": { "en": "Do you pick up inside the Sahl Hasheesh gated resort zone?" },
+        "a": { "en": "Yes. Provide your hotel name and room number so our licensed vehicle enters the Sahl Hasheesh gate and meets you outside reception." }
+      },
+      {
+        "q": { "en": "Can we book a private speedboat from Sahl Hasheesh?" },
+        "a": { "en": "Yes. Your private round-trip car transfer to the departure jetty is included in the flat €10 per-booking supplement." }
+      },
+      {
+        "q": { "en": "Are transfer supplements shown before we send our WhatsApp request?" },
+        "a": { "en": "Yes. Every trip card on this page already shows the total including the €10 Sahl Hasheesh transfer, and the calculator breaks it down line by line." }
+      }
+    ]
+  },
+  {
+    "slug": "soma-bay",
+    "name": { "en": "Soma Bay", "de": "Soma Bay", "ru": "Сома Бэй" },
+    "supplementPerBooking": 20,
+    "distanceFromCenterKm": 50,
+    "direction": "south",
+    "landingPage": true,
+    "intro": {
+      "en": "Staying on the Soma Bay peninsula? You do not need to rely only on hotel-desk prices. Viora arranges direct round-trip transfers from every Soma Bay resort for a flat €20 supplement per booking — covering your entire group — while Luxor and Cairo day trips include Soma Bay pickup free."
+    },
+    "typicalPickupNote": {
+      "en": "Because Soma Bay is about 45–55 minutes south of Hurghada, morning boat pickups usually start around 06:55–07:15."
+    },
+    "faqs": [
+      {
+        "q": { "en": "Why is the Soma Bay pickup supplement €20?" },
+        "a": { "en": "Soma Bay sits roughly 50 km south of central Hurghada, so the round-trip transfer adds about 100 km of driving. Keeping it a flat €20 per booking saves groups and families from per-person markups." }
+      },
+      {
+        "q": { "en": "Is Soma Bay closer to Luxor than Hurghada?" },
+        "a": { "en": "Yes! Soma Bay is closer to the Safaga–Qena highway to Luxor, which trims roughly 30 minutes off your morning drive — and pickup is included free." }
+      },
+      {
+        "q": { "en": "Can you pick up from all hotels on the Soma Bay peninsula?" },
+        "a": { "en": "Yes, all resorts on the Soma Bay peninsula and adjacent Ras Abu Soma hotels are covered." }
+      }
+    ]
+  },
+  {
+    "slug": "safaga",
+    "name": { "en": "Safaga", "de": "Safaga", "ru": "Сафага" },
+    "supplementPerBooking": 20,
+    "distanceFromCenterKm": 60,
+    "direction": "south",
+    "landingPage": true,
+    "intro": {
+      "en": "Safaga sits along the Red Sea coast south of Soma Bay and right at the start of the road to Luxor. Viora offers full access to our Hurghada island trips, private charters, and desert safaris with one clear €20 per-booking transfer fee — and free pickup on Luxor and Cairo day trips."
+    },
+    "typicalPickupNote": {
+      "en": "Pickup from Safaga hotels is typically 50–60 minutes before Hurghada marina departures, and later for Luxor departures since Safaga lies directly on the Luxor route."
+    },
+    "faqs": [
+      {
+        "q": { "en": "Is the €20 Safaga transfer supplement really per booking?" },
+        "a": { "en": "Yes. A group of 4 or 6 pays the exact same €20 total transfer supplement as a couple — never multiplied by guest count." }
+      },
+      {
+        "q": { "en": "Do Luxor day trips pick up from Safaga for free?" },
+        "a": { "en": "Yes. Safaga is right on the highway heading inland to Luxor, so pickup is included at no extra charge." }
+      },
+      {
+        "q": { "en": "What if wind closes the marina on the day of our sea trip?" },
+        "a": { "en": "Our weather guarantee covers both the trip and your transfer: reschedule for free or cancel for a full refund." }
+      }
+    ]
+  }
+]

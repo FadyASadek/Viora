@@ -1,0 +1,24 @@
+---
+import { SITE_CONFIG, withBase } from '@/lib/config';
+
+const target = withBase('/en/');
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Viora — Red Sea Excursions</title>
+    {SITE_CONFIG.demoNoindex && <meta name="robots" content="noindex, nofollow" />}
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <link rel="canonical" href={`${SITE_CONFIG.siteUrl}${target}`} />
+  </head>
+  <body style="font-family: system-ui, sans-serif; padding: 2rem; color: #0B2545;">
+    <p>
+      Redirecting to <a href={target}>Viora English homepage</a>…
+    </p>
+    <script is:inline define:vars={{ target }}>
+      window.location.replace(target);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+---
+import type { Lang } from '@/types/viora';
+import { SITE_CONFIG } from '@/lib/config';
+import { getAllPickupAreas, getAllTrips } from '@/lib/data';
+import { getBookingLabels } from '@/lib/islandLabels';
+import { SUPPORTED_LANGS, langPath, t } from '@/lib/i18n';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import BookingHandoff from '@/islands/BookingHandoff';
+
+export function getStaticPaths() {
+  return SUPPORTED_LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const trips = getAllTrips();
+const areas = getAllPickupAreas();
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t(lang, 'book.title')} | Viora`}
+  description="Review your Hurghada excursion selection, preview your structured WhatsApp booking message, or complete a demo confirmation."
+  hideStickyBar={true}
+>
+  <section class="bg-ink py-9 text-white on-dark sm:py-12">
+    <div class="container-viora">
+      <nav aria-label="Breadcrumb" class="mb-3 text-xs font-medium text-sky">
+        <ol class="m-0 flex items-center gap-2 list-none p-0">
+          <li><a href={langPath(lang)} class="text-sky no-underline hover:underline">Viora</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-white">{t(lang, 'nav.bookNow')}</li>
+        </ol>
+      </nav>
+      <h1 class="text-white">{t(lang, 'book.title')}</h1>
+      <p class="mt-2.5 max-w-2xl text-base text-white/85">{t(lang, 'book.subtitle')}</p>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-12">
+    <div class="container-viora">
+      <BookingHandoff
+        client:load
+        lang={lang}
+        trips={trips}
+        areas={areas}
+        basePath={SITE_CONFIG.basePath}
+        whatsappNumber={SITE_CONFIG.whatsappNumber}
+        contactEmail={SITE_CONFIG.email}
+        showSampleBadge={SITE_CONFIG.showSampleBadge}
+        labels={getBookingLabels(lang)}
+      />
+    </div>
+  </section>
+</BaseLayout>

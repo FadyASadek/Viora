@@ -1,0 +1,69 @@
+name: Build & Deploy Viora Demo
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL || format('https://{0}.github.io', github.repository_owner) }}
+      PUBLIC_BASE_PATH: ${{ vars.PUBLIC_BASE_PATH || format('/{0}/', github.event.repository.name) }}
+      PUBLIC_WHATSAPP_NUMBER: ${{ vars.PUBLIC_WHATSAPP_NUMBER || '+20XXXXXXXXXX' }}
+      PUBLIC_EMAIL: ${{ vars.PUBLIC_EMAIL || 'bookings@viora-demo.example' }}
+      PUBLIC_DEMO_NOINDEX: ${{ vars.PUBLIC_DEMO_NOINDEX || 'true' }}
+      SHOW_SAMPLE_BADGE: ${{ vars.SHOW_SAMPLE_BADGE || 'true' }}
+      PUBLIC_SHOW_SAMPLE_BADGE: ${{ vars.SHOW_SAMPLE_BADGE || 'true' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck, Lint & Unit Tests
+        run: |
+          pnpm check
+          pnpm lint
+          pnpm test
+
+      - name: Build site
+        run: pnpm build
+
+      - name: Verify internal links
+        run: pnpm verify:links
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,218 @@
+---
+interface Props {
+  variant?: 'horizontal' | 'stacked' | 'mark';
+  tone?: 'light' | 'dark';
+  idPrefix?: string;
+  class?: string;
+}
+
+const {
+  variant = 'horizontal',
+  tone = 'light',
+  idPrefix = 'viora',
+  class: className = '',
+} = Astro.props;
+
+const clipId = `${idPrefix}-vClip`;
+const waterId = `${idPrefix}-vWater`;
+const isDark = tone === 'dark';
+---
+
+{variant === 'mark' && (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 100 100"
+    class:list={['inline-block shrink-0', className]}
+    role="img"
+    aria-label="Viora"
+  >
+    {isDark ? (
+      <>
+        <circle cx="50" cy="12" r="7" fill="#FFFFFF" />
+        <path d="M10 16 H37 L50 54 L63 16 H90 L57 90 H43 Z" fill="#FFFFFF" />
+        <path
+          d="M14 50 Q22 44 30 50 T46 50 T62 50 T78 50 T94 50"
+          fill="none"
+          stroke="#0B2545"
+          stroke-width="3.5"
+        />
+      </>
+    ) : (
+      <>
+        <defs>
+          <clipPath id={clipId}>
+            <path d="M10 16 H37 L50 54 L63 16 H90 L57 90 H43 Z" />
+          </clipPath>
+          <linearGradient id={waterId} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1E88E5" />
+            <stop offset="1" stop-color="#0B3F8F" />
+          </linearGradient>
+        </defs>
+        <circle cx="50" cy="12" r="7" fill="#FFC233" />
+        <g clip-path={`url(#${clipId})`}>
+          <rect width="100" height="100" fill="#8FDDF0" />
+          <path
+            d="M0 50 Q8 44 16 50 T32 50 T48 50 T64 50 T80 50 T96 50 T112 50 V100 H0 Z"
+            fill={`url(#${waterId})`}
+          />
+          <path
+            d="M0 50 Q8 44 16 50 T32 50 T48 50 T64 50 T80 50 T96 50 T112 50"
+            fill="none"
+            stroke="#FFFFFF"
+            stroke-width="2.5"
+          />
+          <path
+            d="M0 68 Q8 63 16 68 T32 68 T48 68 T64 68 T80 68 T96 68 T112 68"
+            fill="none"
+            stroke="#FFFFFF"
+            stroke-opacity="0.35"
+            stroke-width="1.5"
+          />
+        </g>
+      </>
+    )}
+  </svg>
+)}
+
+{variant === 'horizontal' && (
+  <span class:list={['inline-flex items-center gap-2 sm:gap-3 min-w-[120px] select-none', className]}>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 100 100"
+      class="h-9 w-9 sm:h-10 sm:w-10 shrink-0"
+      aria-hidden="true"
+    >
+      {isDark ? (
+        <>
+          <circle cx="50" cy="12" r="7" fill="#FFFFFF" />
+          <path d="M10 16 H37 L50 54 L63 16 H90 L57 90 H43 Z" fill="#FFFFFF" />
+          <path
+            d="M14 50 Q22 44 30 50 T46 50 T62 50 T78 50 T94 50"
+            fill="none"
+            stroke="#0B2545"
+            stroke-width="3.5"
+          />
+        </>
+      ) : (
+        <>
+          <defs>
+            <clipPath id={clipId}>
+              <path d="M10 16 H37 L50 54 L63 16 H90 L57 90 H43 Z" />
+            </clipPath>
+            <linearGradient id={waterId} x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1E88E5" />
+              <stop offset="1" stop-color="#0B3F8F" />
+            </linearGradient>
+          </defs>
+          <circle cx="50" cy="12" r="7" fill="#FFC233" />
+          <g clip-path={`url(#${clipId})`}>
+            <rect width="100" height="100" fill="#8FDDF0" />
+            <path
+              d="M0 50 Q8 44 16 50 T32 50 T48 50 T64 50 T80 50 T96 50 T112 50 V100 H0 Z"
+              fill={`url(#${waterId})`}
+            />
+            <path
+              d="M0 50 Q8 44 16 50 T32 50 T48 50 T64 50 T80 50 T96 50 T112 50"
+              fill="none"
+              stroke="#FFFFFF"
+              stroke-width="2.5"
+            />
+            <path
+              d="M0 68 Q8 63 16 68 T32 68 T48 68 T64 68 T80 68 T96 68 T112 68"
+              fill="none"
+              stroke="#FFFFFF"
+              stroke-opacity="0.35"
+              stroke-width="1.5"
+            />
+          </g>
+        </>
+      )}
+    </svg>
+    <span class="flex flex-col leading-none">
+      <span
+        class:list={[
+          'font-heading text-[1.45rem] sm:text-[1.65rem] font-extrabold tracking-[-0.02em] leading-[0.95]',
+          isDark ? 'text-white' : 'text-ink',
+        ]}
+      >
+        viora
+      </span>
+      <span
+        class:list={[
+          'mt-1 font-body text-[0.52rem] sm:text-[0.58rem] font-semibold uppercase tracking-[0.18em] sm:tracking-[0.22em]',
+          isDark ? 'text-sky' : 'text-muted',
+        ]}
+      >
+        RED SEA EXCURSIONS
+      </span>
+    </span>
+  </span>
+)}
+
+{variant === 'stacked' && (
+  <span class:list={['inline-flex flex-col items-start gap-2 select-none', className]}>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 100 100"
+      class="h-12 w-12"
+      aria-hidden="true"
+    >
+      {isDark ? (
+        <>
+          <circle cx="50" cy="12" r="7" fill="#FFFFFF" />
+          <path d="M10 16 H37 L50 54 L63 16 H90 L57 90 H43 Z" fill="#FFFFFF" />
+          <path
+            d="M14 50 Q22 44 30 50 T46 50 T62 50 T78 50 T94 50"
+            fill="none"
+            stroke="#0B2545"
+            stroke-width="3.5"
+          />
+        </>
+      ) : (
+        <>
+          <defs>
+            <clipPath id={clipId}>
+              <path d="M10 16 H37 L50 54 L63 16 H90 L57 90 H43 Z" />
+            </clipPath>
+            <linearGradient id={waterId} x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1E88E5" />
+              <stop offset="1" stop-color="#0B3F8F" />
+            </linearGradient>
+          </defs>
+          <circle cx="50" cy="12" r="7" fill="#FFC233" />
+          <g clip-path={`url(#${clipId})`}>
+            <rect width="100" height="100" fill="#8FDDF0" />
+            <path
+              d="M0 50 Q8 44 16 50 T32 50 T48 50 T64 50 T80 50 T96 50 T112 50 V100 H0 Z"
+              fill={`url(#${waterId})`}
+            />
+            <path
+              d="M0 50 Q8 44 16 50 T32 50 T48 50 T64 50 T80 50 T96 50 T112 50"
+              fill="none"
+              stroke="#FFFFFF"
+              stroke-width="2.5"
+            />
+          </g>
+        </>
+      )}
+    </svg>
+    <span class="flex flex-col leading-none">
+      <span
+        class:list={[
+          'font-heading text-[1.9rem] font-extrabold tracking-[-0.02em] leading-[0.95]',
+          isDark ? 'text-white' : 'text-ink',
+        ]}
+      >
+        viora
+      </span>
+      <span
+        class:list={[
+          'mt-1.5 font-body text-[0.65rem] font-semibold uppercase tracking-[0.22em]',
+          isDark ? 'text-sky' : 'text-muted',
+        ]}
+      >
+        RED SEA EXCURSIONS
+      </span>
+    </span>
+  </span>
+)}

@@ -1,0 +1,84 @@
+---
+import type { Lang } from '@/types/viora';
+import { LANG_META, SUPPORTED_LANGS, langPath, switchLangUrl, t } from '@/lib/i18n';
+import VioraLogo from '@/components/VioraLogo.astro';
+import HeaderControls from '@/islands/HeaderControls';
+
+interface Props {
+  lang: Lang;
+  currentPath: string;
+}
+
+const { lang, currentPath } = Astro.props;
+
+const navLinks = [
+  { label: t(lang, 'nav.sea'), href: langPath(lang, 'excursions/sea-trips/') },
+  { label: t(lang, 'nav.desert'), href: langPath(lang, 'excursions/desert-safaris/') },
+  { label: t(lang, 'nav.private'), href: langPath(lang, 'excursions/private-boats/') },
+  { label: t(lang, 'nav.dayTrips'), href: langPath(lang, 'excursions/day-trips/') },
+  { label: t(lang, 'nav.planMyDays'), href: langPath(lang, 'plan-my-days/') },
+];
+
+const extraMobileLinks = [
+  { label: t(lang, 'nav.allExcursions'), href: langPath(lang, 'excursions/') },
+  { label: t(lang, 'nav.helpMeDecide'), href: langPath(lang, 'help-me-decide/') },
+  { label: t(lang, 'footer.faq'), href: langPath(lang, 'faq/') },
+  { label: t(lang, 'footer.contactLink'), href: langPath(lang, 'contact/') },
+];
+
+const langLinks = SUPPORTED_LANGS.map((code) => ({
+  code,
+  label: LANG_META[code].label,
+  nativeName: LANG_META[code].nativeName,
+  href: switchLangUrl(currentPath, code),
+}));
+
+const bookHref = langPath(lang, 'excursions/');
+---
+
+<header class="sticky top-0 z-40 border-b border-[#d8e5f0] bg-white/95 backdrop-blur-md">
+  <div class="container-viora flex h-[72px] items-center justify-between gap-4">
+    <a
+      href={langPath(lang)}
+      aria-label="Viora — Red Sea Excursions Home"
+      class="inline-flex min-h-[44px] items-center no-underline"
+    >
+      <VioraLogo variant="horizontal" tone="light" idPrefix="hdr" />
+    </a>
+
+    <nav aria-label="Main navigation" class="hidden items-center gap-1 lg:flex">
+      {navLinks.map((item) => {
+        const isActive = currentPath === item.href;
+        return (
+          <a
+            href={item.href}
+            aria-current={isActive ? 'page' : undefined}
+            class:list={[
+              'inline-flex min-h-[44px] items-center rounded-full px-3.5 text-[0.9375rem] font-medium no-underline transition',
+              isActive
+                ? 'bg-sky text-ink font-semibold'
+                : 'text-ink hover:bg-mist hover:text-sea',
+            ]}
+          >
+            {item.label}
+          </a>
+        );
+      })}
+    </nav>
+
+    <HeaderControls
+      client:load
+      lang={lang}
+      navLinks={navLinks}
+      extraMobileLinks={extraMobileLinks}
+      langLinks={langLinks}
+      bookHref={bookHref}
+      labels={{
+        bookNow: t(lang, 'nav.bookNow'),
+        menuOpen: t(lang, 'nav.menuOpen'),
+        menuClose: t(lang, 'nav.menuClose'),
+        language: t(lang, 'nav.language'),
+      }}
+    />
+  </div>
+</header>

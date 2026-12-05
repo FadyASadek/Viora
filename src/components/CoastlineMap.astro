@@ -1,0 +1,127 @@
+---
+interface Props {
+  highlightSlug?: string;
+}
+
+const { highlightSlug = 'hurghada' } = Astro.props;
+
+const stops = [
+  { slug: 'el-gouna', label: 'El Gouna', fee: '€10 / booking', y: 52, km: '25 km N' },
+  { slug: 'hurghada', label: 'Hurghada', fee: 'Free pickup', y: 122, km: 'Marina hub' },
+  { slug: 'sahl-hasheesh', label: 'Sahl Hasheesh', fee: '€10 / booking', y: 186, km: '22 km S' },
+  { slug: 'makadi-bay', label: 'Makadi Bay', fee: '€10 / booking', y: 244, km: '32 km S' },
+  { slug: 'soma-bay', label: 'Soma Bay', fee: '€20 / booking', y: 304, km: '50 km S' },
+  { slug: 'safaga', label: 'Safaga', fee: '€20 / booking', y: 362, km: '60 km S' },
+];
+---
+
+<figure class="card-viora overflow-hidden p-0 m-0">
+  <svg
+    viewBox="0 0 640 415"
+    role="img"
+    aria-label="Schematic map of Red Sea pickup zones from El Gouna to Safaga around Hurghada"
+    class="block h-auto w-full"
+  >
+    <rect width="640" height="415" fill="#F3F8FC" />
+    <path
+      d="M0 0 H290 Q320 90 302 170 Q288 260 326 340 L345 415 H0 Z"
+      fill="#ECE3D2"
+    />
+    <path
+      d="M290 0 Q320 90 302 170 Q288 260 326 340 L345 415 H640 V0 Z"
+      fill="#D7F0FA"
+    />
+    <path
+      d="M290 0 Q320 90 302 170 Q288 260 326 340 L345 415"
+      fill="none"
+      stroke="#1565C0"
+      stroke-width="3"
+      stroke-dasharray="6 5"
+    />
+    <ellipse cx="458" cy="140" rx="46" ry="26" fill="#E8DEC7" stroke="#1565C0" stroke-width="1.5" />
+    <text x="458" y="144" text-anchor="middle" font-family="Onest, sans-serif" font-size="12" font-weight="700" fill="#0B2545">
+      Giftun Island
+    </text>
+    <text x="458" y="160" text-anchor="middle" font-family="Onest, sans-serif" font-size="10.5" fill="#46566B">
+      Orange Bay &amp; Paradise
+    </text>
+
+    <text x="530" y="340" text-anchor="middle" font-family="Commissioner, sans-serif" font-size="18" font-weight="700" fill="#1565C0" fill-opacity="0.45" letter-spacing="3">
+      RED SEA
+    </text>
+    <text x="24" y="405" font-family="Onest, sans-serif" font-size="11" font-weight="600" fill="#46566B">
+      EASTERN DESERT · LUXOR ROAD →
+    </text>
+
+    {stops.map((stop) => {
+      const isSelected = stop.slug === highlightSlug;
+      const cx = stop.slug === 'hurghada' ? 306 : stop.slug === 'el-gouna' ? 302 : stop.slug === 'safaga' ? 336 : 308;
+      return (
+        <g>
+          {isSelected && (
+            <circle cx={cx} cy={stop.y} r="16" fill="#FFC233" fill-opacity="0.45" />
+          )}
+          <circle
+            cx={cx}
+            cy={stop.y}
+            r={isSelected ? 8 : 6}
+            fill={isSelected ? '#FFC233' : '#1565C0'}
+            stroke="#0B2545"
+            stroke-width="2"
+          />
+          <rect
+            x="24"
+            y={stop.y - 19}
+            width="238"
+            height="38"
+            rx="10"
+            fill={isSelected ? '#0B2545' : '#FFFFFF'}
+            stroke={isSelected ? '#0B2545' : '#D0DFEC'}
+            stroke-width="1.5"
+          />
+          <line
+            x1="262"
+            y1={stop.y}
+            x2={cx - 10}
+            y2={stop.y}
+            stroke={isSelected ? '#0B2545' : '#8BA8C4'}
+            stroke-width={isSelected ? 2 : 1.2}
+          />
+          <text
+            x="38"
+            y={stop.y - 2}
+            font-family="Commissioner, sans-serif"
+            font-size="13.5"
+            font-weight="700"
+            fill={isSelected ? '#FFFFFF' : '#0B2545'}
+          >
+            {stop.label}
+          </text>
+          <text
+            x="38"
+            y={stop.y + 13}
+            font-family="Onest, sans-serif"
+            font-size="10.5"
+            fill={isSelected ? '#8FDDF0' : '#46566B'}
+          >
+            {stop.km}
+          </text>
+          <text
+            x="248"
+            y={stop.y + 4}
+            text-anchor="end"
+            font-family="Onest, sans-serif"
+            font-size="11.5"
+            font-weight="700"
+            fill={isSelected ? '#FFC233' : '#1565C0'}
+          >
+            {stop.fee}
+          </text>
+        </g>
+      );
+    })}
+  </svg>
+  <figcaption class="border-t border-[#e5eff7] bg-white px-4 py-2.5 text-xs text-muted">
+    Static schematic pickup map (demo). Luxor &amp; Cairo day trips include free pickup from all zones shown.
+  </figcaption>
+</figure>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" role="img" aria-label="Viora — Red Sea Excursions">
+<svg x="0" y="10" width="100" height="100" viewBox="0 0 100 100">  <defs>
+    <clipPath id="vClip"><path d="M10 16 H37 L50 54 L63 16 H90 L57 90 H43 Z"/></clipPath>
+    <linearGradient id="vWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E88E5"/><stop offset="1" stop-color="#0B3F8F"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="12" r="7" fill="#FFC233"/>
+  <g clip-path="url(#vClip)">
+    <rect width="100" height="100" fill="#8FDDF0"/>
+    <path d="M0 50 Q8 44 16 50 T32 50 T48 50 T64 50 T80 50 T96 50 T112 50 V100 H0 Z" fill="url(#vWater)"/>
+    <path d="M0 50 Q8 44 16 50 T32 50 T48 50 T64 50 T80 50 T96 50 T112 50" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+    <path d="M0 68 Q8 63 16 68 T32 68 T48 68 T64 68 T80 68 T96 68 T112 68" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.5"/>
+  </g>
+</svg>
+<text x="122" y="70" font-family="Commissioner, sans-serif" font-weight="800" font-size="64" letter-spacing="-1.3" fill="#0B2545">viora</text>
+<text x="124" y="98" font-family="Onest, sans-serif" font-weight="600" font-size="13" letter-spacing="2.9" fill="#46566B">RED SEA EXCURSIONS</text>
+</svg>

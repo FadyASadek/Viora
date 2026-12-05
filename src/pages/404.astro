@@ -1,0 +1,66 @@
+---
+import { SITE_CONFIG } from '@/lib/config';
+import { langPath } from '@/lib/i18n';
+import { buildWhatsAppUrl } from '@/lib/whatsapp';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+
+const whatsappHref = buildWhatsAppUrl(
+  'Hello Viora, I could not find a page on the website and need help choosing an excursion.',
+  SITE_CONFIG.whatsappNumber,
+);
+---
+
+<BaseLayout
+  lang="en"
+  title="Page Not Found (404) | Viora"
+  description="The page you are looking for could not be found. Browse Hurghada excursions or message Viora on WhatsApp."
+  noindex={true}
+  disableHreflang={true}
+>
+  <section class="py-20">
+    <div class="container-viora max-w-2xl text-center">
+      <div class="mx-auto inline-flex h-16 w-16 items-center justify-center rounded-full bg-sky text-ink">
+        <Icon name="compass" size={32} />
+      </div>
+      <p class="mt-5 text-sm font-bold uppercase tracking-widest text-sea">Error 404</p>
+      <h1 class="mt-2">We couldn&apos;t find that page</h1>
+      <p class="mt-4 text-base text-muted">
+        The link may have moved or the URL may be mistyped. Head back to our Hurghada excursions catalogue or ask us directly on WhatsApp.
+      </p>
+
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+        <a href={langPath('en', 'excursions/')} class="btn-primary">
+          Browse all excursions
+        </a>
+        <a href={langPath('en')} class="btn-outline">
+          Back to homepage
+        </a>
+        <a
+          href={whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-whatsapp"
+        >
+          <Icon name="message-circle" size={18} />
+          Ask on WhatsApp
+        </a>
+      </div>
+
+      <div class="mt-10 flex flex-wrap justify-center gap-2 text-sm">
+        <a href={langPath('en', 'excursions/sea-trips/')} class="rounded-full bg-white px-4 py-2 font-semibold text-ink no-underline border border-[#d8e5f0] hover:border-sea">
+          Sea trips
+        </a>
+        <a href={langPath('en', 'excursions/desert-safaris/')} class="rounded-full bg-white px-4 py-2 font-semibold text-ink no-underline border border-[#d8e5f0] hover:border-sea">
+          Desert safaris
+        </a>
+        <a href={langPath('en', 'excursions/private-boats/')} class="rounded-full bg-white px-4 py-2 font-semibold text-ink no-underline border border-[#d8e5f0] hover:border-sea">
+          Private boats
+        </a>
+        <a href={langPath('en', 'plan-my-days/')} class="rounded-full bg-white px-4 py-2 font-semibold text-ink no-underline border border-[#d8e5f0] hover:border-sea">
+          Plan my days
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
