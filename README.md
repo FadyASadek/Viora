@@ -20,7 +20,7 @@ pnpm verify:links  # Check internal links, H1 counts, and content rules in dist/
 Copy `.env.example` to `.env` to override defaults:
 
 - `PUBLIC_SITE_URL` — Canonical site origin
-- `PUBLIC_BASE_PATH` — Base path (`/` for root hosting, `/Voira/` for GitHub Pages)
+- `PUBLIC_BASE_PATH` — Base path (`/` for root hosting, `/Viora/` for GitHub Pages)
 - `PUBLIC_WHATSAPP_NUMBER` — WhatsApp number (placeholder `+20XXXXXXXXXX` in demo)
 - `PUBLIC_EMAIL` — Contact and booking hand-off email
 - `PUBLIC_DEMO_NOINDEX` — Keeps `noindex` and `Disallow: /` active on demo deployments (`true`)
