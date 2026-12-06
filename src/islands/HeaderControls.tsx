@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { ChevronDown, Globe, Menu, X } from 'lucide-react';
 import type { Lang } from '@/types/viora';
 import { useDialogFocusTrap } from '@/lib/useDialogFocusTrap';
@@ -132,81 +133,84 @@ export default function HeaderControls({
         <Menu size={22} strokeWidth={1.75} aria-hidden="true" />
       </button>
 
-      {mobileOpen && (
-        <div
-          ref={mobileDialogRef}
-          id="viora-mobile-drawer"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Mobile navigation"
-          className="fixed inset-0 z-50 flex flex-col bg-ink text-white on-dark lg:hidden"
-        >
-          <div className="container-viora flex h-[72px] items-center justify-between border-b border-white/15">
-            <span className="font-heading text-2xl font-extrabold tracking-[-0.02em] text-white">
-              viora
-            </span>
-            <button
-              type="button"
-              onClick={closeMobileMenu}
-              aria-label={labels.menuClose}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20 cursor-pointer"
-            >
-              <X size={22} strokeWidth={1.75} aria-hidden="true" />
-            </button>
-          </div>
+      {/* Portal to <body>: the header's backdrop-filter would otherwise trap this fixed overlay inside the 72px header. */}
+      {mobileOpen &&
+        createPortal(
+          <div
+            ref={mobileDialogRef}
+            id="viora-mobile-drawer"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Mobile navigation"
+            className="fixed inset-0 z-50 flex flex-col bg-ink text-white on-dark lg:hidden"
+          >
+            <div className="container-viora flex h-[72px] items-center justify-between border-b border-white/15">
+              <span className="font-heading text-2xl font-extrabold tracking-[-0.02em] text-white">
+                viora
+              </span>
+              <button
+                type="button"
+                onClick={closeMobileMenu}
+                aria-label={labels.menuClose}
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20 cursor-pointer"
+              >
+                <X size={22} strokeWidth={1.75} aria-hidden="true" />
+              </button>
+            </div>
 
-          <div className="container-viora flex flex-1 flex-col justify-between overflow-y-auto py-6">
-            <nav aria-label="Mobile menu" className="flex flex-col gap-1">
-              {navLinks.map((item) => (
-                <a
-                  key={item.href}
-                  href={item.href}
-                  onClick={() => setMobileOpen(false)}
-                  className="flex min-h-[52px] items-center rounded-[14px] px-4 font-heading text-2xl font-bold text-white no-underline hover:bg-white/10"
-                >
-                  {item.label}
-                </a>
-              ))}
-              <div className="my-3 h-px bg-white/15" />
-              {extraMobileLinks.map((item) => (
-                <a
-                  key={item.href}
-                  href={item.href}
-                  onClick={() => setMobileOpen(false)}
-                  className="flex min-h-[44px] items-center rounded-[12px] px-4 text-base font-medium text-sky no-underline hover:bg-white/10"
-                >
-                  {item.label}
-                </a>
-              ))}
-            </nav>
-
-            <div className="mt-6 flex flex-col gap-4 border-t border-white/15 pt-5">
-              <div className="flex items-center gap-2">
-                {langLinks.map((item) => (
+            <div className="container-viora flex flex-1 flex-col justify-between overflow-y-auto py-6">
+              <nav aria-label="Mobile menu" className="flex flex-col gap-1">
+                {navLinks.map((item) => (
                   <a
-                    key={item.code}
+                    key={item.href}
                     href={item.href}
-                    className={`inline-flex min-h-[44px] flex-1 items-center justify-center rounded-full text-sm font-bold no-underline ${
-                      item.code === lang
-                        ? 'bg-sky text-ink'
-                        : 'border border-white/25 text-white hover:bg-white/10'
-                    }`}
+                    onClick={() => setMobileOpen(false)}
+                    className="flex min-h-[52px] items-center rounded-[14px] px-4 font-heading text-2xl font-bold text-white no-underline hover:bg-white/10"
                   >
                     {item.label}
                   </a>
                 ))}
+                <div className="my-3 h-px bg-white/15" />
+                {extraMobileLinks.map((item) => (
+                  <a
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setMobileOpen(false)}
+                    className="flex min-h-[44px] items-center rounded-[12px] px-4 text-base font-medium text-sky no-underline hover:bg-white/10"
+                  >
+                    {item.label}
+                  </a>
+                ))}
+              </nav>
+
+              <div className="mt-6 flex flex-col gap-4 border-t border-white/15 pt-5">
+                <div className="flex items-center gap-2">
+                  {langLinks.map((item) => (
+                    <a
+                      key={item.code}
+                      href={item.href}
+                      className={`inline-flex min-h-[44px] flex-1 items-center justify-center rounded-full text-sm font-bold no-underline ${
+                        item.code === lang
+                          ? 'bg-sky text-ink'
+                          : 'border border-white/25 text-white hover:bg-white/10'
+                      }`}
+                    >
+                      {item.label}
+                    </a>
+                  ))}
+                </div>
+                <a
+                  href={bookHref}
+                  onClick={() => setMobileOpen(false)}
+                  className="btn-sun w-full text-center"
+                >
+                  {labels.bookNow}
+                </a>
               </div>
-              <a
-                href={bookHref}
-                onClick={() => setMobileOpen(false)}
-                className="btn-sun w-full text-center"
-              >
-                {labels.bookNow}
-              </a>
             </div>
-          </div>
-        </div>
-      )}
+          </div>,
+          document.body,
+        )}
     </div>
   );
 }
